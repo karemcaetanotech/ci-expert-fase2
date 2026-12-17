@@ -1,75 +1,129 @@
-
-`ifndef ALU_MONITOR_SV
-`define ALU_MONITOR_SV
+`ifndef ALU_SCOREBOARD_SV
+`define ALU_SCOREBOARD_SV
 
 import uvm_pkg::*;
 `include "uvm_macros.svh"
 
-class alu_monitor extends uvm_monitor;
+class alu_scoreboard extends uvm_scoreboard;
 
-    `uvm_component_utils(alu_monitor)
+    `uvm_component_utils(alu_scoreboard)
 
-    virtual alu_if vif;
+    uvm_analysis_imp #(alu_item, alu_scoreboard) analysis_export;
 
-    uvm_analysis_port #(alu_item) analysis_port;
+    int unsigned total_tests = 0;
+    int unsigned passed_tests = 0;
+    int unsigned failed_tests = 0;
 
     function new(string name, uvm_component parent);
         super.new(name, parent);
-        analysis_port = new("analysis_port", this);
+        analysis_export = new("analysis_export", this);
     endfunction
 
-    function void build_phase(uvm_phase phase);
-        super.build_phase(phase);
+    function logic [31:0] calculate_expected(alu_item item);
 
-        if (!uvm_config_db#(virtual alu_if)::get(
-            this, "", "vif", vif)) begin
+        logic [31:0] a;
+        logic [31:0] b;
+        logic [31:0] expected;
 
-            `uvm_fatal("ALU_MONITOR",
-                       "Interface alu_if nao configurada.")
-        end
-    endfunction
+        a = item.rs1_data;
 
-    task run_phase(uvm_phase phase);
+        b = item.alu_2nd_operand_source ?
+            item.rs2_data : item.immediate;
 
-        alu_item item;
+        case (item.alu_operation_code[2:0])
 
-        forever begin
+            3'b000:
+                expected = item.alu_operation_code[3] ?
+                           a - b : a + b;
 
-            @(posedge vif.clk);
+            3'b001:
+                expected = a << b[4:0];
 
-            if (vif.valid === 1'b1) begin
+            3'b010:
+                expected = ($signed(a) < $signed(b)) ?
+                           32'd1 : 32'd0;
 
-                item = alu_item::type_id::create(
-                    "observed_item");
+            3'b011:
+                expected = (a < b) ? 32'd1 : 32'd0;
 
-                item.rs1_data = vif.rs1_data;
-                item.rs2_data = vif.rs2_data;
-                item.immediate = vif.immediate;
+            3'b100:
+                expected = a ^ b;
 
-                item.alu_2nd_operand_source =
-                    vif.alu_2nd_operand_source;
-
-                item.alu_operation_code =
-                    vif.alu_operation_code;
-
-                item.alu_output = vif.alu_output;
-
-                `uvm_info("ALU_MONITOR",
-                    $sformatf(
-                        "OP=%h RS1=%h RS2=%h IMM=%h SRC=%b RESULT=%h",
-                        item.alu_operation_code,
-                        item.rs1_data,
-                        item.rs2_data,
-                        item.immediate,
-                        item.alu_2nd_operand_source,
-                        item.alu_output),
-                    UVM_MEDIUM)
-
-                analysis_port.write(item);
-
+            3'b101: begin
+                if (item.alu_operation_code[3])
+                    expected = $signed(a) >>> b[4:0];
+                else
+                    expected = a >> b[4:0];
             end
+
+            3'b110:
+                expected = a | b;
+
+            3'b111:
+                expected = a & b;
+
+            default:
+                expected = 32'hxxxxxxxx;
+
+        endcase
+
+        return expected;
+
+    endfunction
+
+    function void write(alu_item item);
+
+        logic [31:0] expected;
+
+        total_tests++;
+
+        expected = calculate_expected(item);
+
+        if (!$isunknown(expected) &&
+            item.alu_output === expected) begin
+
+            passed_tests++;
+
+            `uvm_info("ALU_SCOREBOARD",
+                $sformatf(
+                    "PASS | OP=%h EXPECTED=%h ACTUAL=%h",
+                    item.alu_operation_code,
+                    expected,
+                    item.alu_output),
+                UVM_MEDIUM)
+
+        end else begin
+
+            failed_tests++;
+
+            `uvm_error("ALU_SCOREBOARD",
+                $sformatf(
+                    "FAIL | OP=%h EXPECTED=%h ACTUAL=%h",
+                    item.alu_operation_code,
+                    expected,
+                    item.alu_output))
+
         end
-    endtask
+
+    endfunction
+
+    function void report_phase(uvm_phase phase);
+
+        super.report_phase(phase);
+
+        `uvm_info("ALU_SCOREBOARD",
+            $sformatf(
+                "TOTAL=%0d | PASSED=%0d | FAILED=%0d",
+                total_tests,
+                passed_tests,
+                failed_tests),
+            UVM_NONE)
+
+        if (total_tests == 0)
+            `uvm_error("ALU_SCOREBOARD",
+                       "Nenhuma transacao verificada.")
+
+    endfunction
 
 endclass
 
