@@ -70,15 +70,15 @@ class alu_coverage extends uvm_subscriber #(alu_item);
         alu_cg = new();
     endfunction
 
-    function void write(alu_item item);
+    function void write(alu_item t);
 
-        op = item.alu_operation_code;
+        op = t.alu_operation_code;
 
-        source = item.alu_2nd_operand_source;
+        source = t.alu_2nd_operand_source;
 
         operand_b = source
-            ? item.rs2_data
-            : item.immediate;
+            ? t.rs2_data
+            : t.immediate;
 
         alu_cg.sample();
 
