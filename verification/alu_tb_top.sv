@@ -62,4 +62,41 @@ module alu_tb_top;
         $fatal(1, "Simulation timeout.");
     end
 
+
+    // Controlled transient single-bit fault injection
+    initial begin : fault_injection
+        logic [31:0] original_value;
+        logic [31:0] faulty_value;
+        int fault_bit;
+
+        if ($test$plusargs("FAULT_INJECTION")) begin
+            wait (vif.valid === 1'b1);
+            #1ns;
+
+            original_value = dut.alu_2nd_operand;
+            fault_bit = 0;
+
+            if ($value$plusargs("FAULT_BIT=%d", fault_bit)) begin
+                if (fault_bit < 0 || fault_bit > 31)
+                    $fatal(1, "Invalid fault bit.");
+            end
+
+            faulty_value = original_value ^ (32'h1 << fault_bit);
+
+            $display("[FAULT_INJECTION] Bit=%0d", fault_bit);
+
+            force dut.alu_2nd_operand = faulty_value;
+
+            $display("[FAULT_INJECTION] Original=%h Faulty=%h",
+                     original_value, faulty_value);
+
+            @(posedge clk);
+            #1ns;
+
+            release dut.alu_2nd_operand;
+
+            $display("[FAULT_INJECTION] Fault released");
+        end
+    end
+
 endmodule

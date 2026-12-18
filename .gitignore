@@ -1,0 +1,14 @@
+
+# Synopsys VCS generated files
+/csrc/
+/cm.log
+/tr_db.log
+/ucli.key
+/vc_hdrs.h
+simv
+simv.daidir/
+*.vdb/
+*.vpd
+*.fsdb
+*.out
+__pycache__/
