@@ -27,6 +27,8 @@ class alu_test extends uvm_test;
     task run_phase(uvm_phase phase);
 
         alu_sequence seq;
+        alu_random_sequence random_seq;
+        int num_vectors;
 
         phase.raise_objection(this);
 
@@ -34,10 +36,26 @@ class alu_test extends uvm_test;
             "Starting ALU verification",
             UVM_LOW)
 
-        seq = alu_sequence::type_id::create(
-            "seq");
+        if ($test$plusargs("RANDOM_TEST")) begin
 
-        seq.start(env.agent.sequencer);
+            random_seq = alu_random_sequence::type_id::create(
+                "random_seq");
+
+            if ($value$plusargs("NUM_VECTORS=%d", num_vectors)) begin
+                if (num_vectors <= 0) begin
+                    `uvm_fatal("ALU_TEST", "NUM_VECTORS must be positive")
+                end
+                random_seq.num_vectors = num_vectors;
+            end
+
+            random_seq.start(env.agent.sequencer);
+
+        end else begin
+
+            seq = alu_sequence::type_id::create("seq");
+            seq.start(env.agent.sequencer);
+
+        end
 
         `uvm_info("ALU_TEST",
             "ALU sequence completed",

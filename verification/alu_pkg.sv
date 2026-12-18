@@ -9,6 +9,7 @@ package alu_pkg;
 
     `include "alu_item.sv"
     `include "alu_sequence.sv"
+    `include "alu_random_sequence.sv"
     `include "alu_sequencer.sv"
     `include "alu_driver.sv"
     `include "alu_monitor.sv"

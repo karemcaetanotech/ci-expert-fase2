@@ -44,7 +44,21 @@ module alu_tb_top;
 
     // Protecao contra simulacao infinita
     initial begin
-        #100000;
+        int num_vectors;
+        time timeout_ns;
+
+        num_vectors = 1000;
+
+        if ($value$plusargs("NUM_VECTORS=%d", num_vectors)) begin
+            if (num_vectors <= 0)
+                $fatal(1, "Invalid number of vectors.");
+        end
+
+        timeout_ns = 100000 + (64'd40 * num_vectors);
+
+        $display("Simulation timeout: %0d ns", timeout_ns);
+
+        #(timeout_ns * 1ns);
         $fatal(1, "Simulation timeout.");
     end
 
