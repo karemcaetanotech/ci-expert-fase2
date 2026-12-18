@@ -1,0 +1,388 @@
+========================================
+results/fault_injection/campaign_32bits
+--- Bit 0 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=0 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_0.log
+[FAULT_INJECTION] Bit=0
+[FAULT_INJECTION] Original=00000014 Faulty=00000015
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 1 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=1 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_1.log
+[FAULT_INJECTION] Bit=1
+[FAULT_INJECTION] Original=00000014 Faulty=00000016
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 2 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=2 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_2.log
+[FAULT_INJECTION] Bit=2
+[FAULT_INJECTION] Original=00000014 Faulty=00000010
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 3 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=3 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_3.log
+[FAULT_INJECTION] Bit=3
+[FAULT_INJECTION] Original=00000014 Faulty=0000001c
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 4 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=4 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_4.log
+[FAULT_INJECTION] Bit=4
+[FAULT_INJECTION] Original=00000014 Faulty=00000004
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 5 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=5 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_5.log
+[FAULT_INJECTION] Bit=5
+[FAULT_INJECTION] Original=00000014 Faulty=00000034
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 6 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=6 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_6.log
+[FAULT_INJECTION] Bit=6
+[FAULT_INJECTION] Original=00000014 Faulty=00000054
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 7 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=7 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_7.log
+[FAULT_INJECTION] Bit=7
+[FAULT_INJECTION] Original=00000014 Faulty=00000094
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 8 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=8 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_8.log
+[FAULT_INJECTION] Bit=8
+[FAULT_INJECTION] Original=00000014 Faulty=00000114
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 9 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=9 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_9.log
+[FAULT_INJECTION] Bit=9
+[FAULT_INJECTION] Original=00000014 Faulty=00000214
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 10 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=10 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_10.log
+[FAULT_INJECTION] Bit=10
+[FAULT_INJECTION] Original=00000014 Faulty=00000414
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 11 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=11 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_11.log
+[FAULT_INJECTION] Bit=11
+[FAULT_INJECTION] Original=00000014 Faulty=00000814
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 12 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=12 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_12.log
+[FAULT_INJECTION] Bit=12
+[FAULT_INJECTION] Original=00000014 Faulty=00001014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 13 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=13 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_13.log
+[FAULT_INJECTION] Bit=13
+[FAULT_INJECTION] Original=00000014 Faulty=00002014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 14 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=14 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_14.log
+[FAULT_INJECTION] Bit=14
+[FAULT_INJECTION] Original=00000014 Faulty=00004014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 15 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=15 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_15.log
+[FAULT_INJECTION] Bit=15
+[FAULT_INJECTION] Original=00000014 Faulty=00008014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 16 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=16 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_16.log
+[FAULT_INJECTION] Bit=16
+[FAULT_INJECTION] Original=00000014 Faulty=00010014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 17 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=17 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_17.log
+[FAULT_INJECTION] Bit=17
+[FAULT_INJECTION] Original=00000014 Faulty=00020014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 18 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=18 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_18.log
+[FAULT_INJECTION] Bit=18
+[FAULT_INJECTION] Original=00000014 Faulty=00040014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 19 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=19 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_19.log
+[FAULT_INJECTION] Bit=19
+[FAULT_INJECTION] Original=00000014 Faulty=00080014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 20 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=20 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_20.log
+[FAULT_INJECTION] Bit=20
+[FAULT_INJECTION] Original=00000014 Faulty=00100014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 21 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=21 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_21.log
+[FAULT_INJECTION] Bit=21
+[FAULT_INJECTION] Original=00000014 Faulty=00200014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 22 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=22 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_22.log
+[FAULT_INJECTION] Bit=22
+[FAULT_INJECTION] Original=00000014 Faulty=00400014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 23 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=23 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_23.log
+[FAULT_INJECTION] Bit=23
+[FAULT_INJECTION] Original=00000014 Faulty=00800014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 24 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=24 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_24.log
+[FAULT_INJECTION] Bit=24
+[FAULT_INJECTION] Original=00000014 Faulty=01000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 25 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=25 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_25.log
+[FAULT_INJECTION] Bit=25
+[FAULT_INJECTION] Original=00000014 Faulty=02000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 26 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=26 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_26.log
+[FAULT_INJECTION] Bit=26
+[FAULT_INJECTION] Original=00000014 Faulty=04000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 27 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=27 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_27.log
+[FAULT_INJECTION] Bit=27
+[FAULT_INJECTION] Original=00000014 Faulty=08000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 28 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=28 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_28.log
+[FAULT_INJECTION] Bit=28
+[FAULT_INJECTION] Original=00000014 Faulty=10000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 29 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=29 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_29.log
+[FAULT_INJECTION] Bit=29
+[FAULT_INJECTION] Original=00000014 Faulty=20000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 30 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=30 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_30.log
+[FAULT_INJECTION] Bit=30
+[FAULT_INJECTION] Original=00000014 Faulty=40000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 31 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=31 +ntb_random_seed=42 -l results/fault_injection/campaign_32bits/bit_31.log
+[FAULT_INJECTION] Bit=31
+[FAULT_INJECTION] Original=00000014 Faulty=80000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+========================================
+results/fault_injection/campaign_20261217_231239
+--- Bit 0 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=0 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_0.log
+[FAULT_INJECTION] Bit=0
+[FAULT_INJECTION] Original=00000014 Faulty=00000015
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 1 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=1 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_1.log
+[FAULT_INJECTION] Bit=1
+[FAULT_INJECTION] Original=00000014 Faulty=00000016
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 2 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=2 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_2.log
+[FAULT_INJECTION] Bit=2
+[FAULT_INJECTION] Original=00000014 Faulty=00000010
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 3 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=3 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_3.log
+[FAULT_INJECTION] Bit=3
+[FAULT_INJECTION] Original=00000014 Faulty=0000001c
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 4 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=4 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_4.log
+[FAULT_INJECTION] Bit=4
+[FAULT_INJECTION] Original=00000014 Faulty=00000004
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 5 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=5 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_5.log
+[FAULT_INJECTION] Bit=5
+[FAULT_INJECTION] Original=00000014 Faulty=00000034
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 6 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=6 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_6.log
+[FAULT_INJECTION] Bit=6
+[FAULT_INJECTION] Original=00000014 Faulty=00000054
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 7 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=7 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_7.log
+[FAULT_INJECTION] Bit=7
+[FAULT_INJECTION] Original=00000014 Faulty=00000094
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 8 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=8 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_8.log
+[FAULT_INJECTION] Bit=8
+[FAULT_INJECTION] Original=00000014 Faulty=00000114
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 9 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=9 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_9.log
+[FAULT_INJECTION] Bit=9
+[FAULT_INJECTION] Original=00000014 Faulty=00000214
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 10 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=10 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_10.log
+[FAULT_INJECTION] Bit=10
+[FAULT_INJECTION] Original=00000014 Faulty=00000414
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 11 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=11 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_11.log
+[FAULT_INJECTION] Bit=11
+[FAULT_INJECTION] Original=00000014 Faulty=00000814
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 12 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=12 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_12.log
+[FAULT_INJECTION] Bit=12
+[FAULT_INJECTION] Original=00000014 Faulty=00001014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 13 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=13 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_13.log
+[FAULT_INJECTION] Bit=13
+[FAULT_INJECTION] Original=00000014 Faulty=00002014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 14 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=14 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_14.log
+[FAULT_INJECTION] Bit=14
+[FAULT_INJECTION] Original=00000014 Faulty=00004014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 15 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=15 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_15.log
+[FAULT_INJECTION] Bit=15
+[FAULT_INJECTION] Original=00000014 Faulty=00008014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 16 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=16 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_16.log
+[FAULT_INJECTION] Bit=16
+[FAULT_INJECTION] Original=00000014 Faulty=00010014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 17 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=17 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_17.log
+[FAULT_INJECTION] Bit=17
+[FAULT_INJECTION] Original=00000014 Faulty=00020014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 18 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=18 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_18.log
+[FAULT_INJECTION] Bit=18
+[FAULT_INJECTION] Original=00000014 Faulty=00040014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 19 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=19 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_19.log
+[FAULT_INJECTION] Bit=19
+[FAULT_INJECTION] Original=00000014 Faulty=00080014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 20 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=20 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_20.log
+[FAULT_INJECTION] Bit=20
+[FAULT_INJECTION] Original=00000014 Faulty=00100014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 21 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=21 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_21.log
+[FAULT_INJECTION] Bit=21
+[FAULT_INJECTION] Original=00000014 Faulty=00200014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 22 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=22 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_22.log
+[FAULT_INJECTION] Bit=22
+[FAULT_INJECTION] Original=00000014 Faulty=00400014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 23 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=23 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_23.log
+[FAULT_INJECTION] Bit=23
+[FAULT_INJECTION] Original=00000014 Faulty=00800014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 24 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=24 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_24.log
+[FAULT_INJECTION] Bit=24
+[FAULT_INJECTION] Original=00000014 Faulty=01000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 25 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=25 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_25.log
+[FAULT_INJECTION] Bit=25
+[FAULT_INJECTION] Original=00000014 Faulty=02000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 26 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=26 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_26.log
+[FAULT_INJECTION] Bit=26
+[FAULT_INJECTION] Original=00000014 Faulty=04000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 27 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=27 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_27.log
+[FAULT_INJECTION] Bit=27
+[FAULT_INJECTION] Original=00000014 Faulty=08000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 28 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=28 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_28.log
+[FAULT_INJECTION] Bit=28
+[FAULT_INJECTION] Original=00000014 Faulty=10000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 29 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=29 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_29.log
+[FAULT_INJECTION] Bit=29
+[FAULT_INJECTION] Original=00000014 Faulty=20000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 30 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=30 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_30.log
+[FAULT_INJECTION] Bit=30
+[FAULT_INJECTION] Original=00000014 Faulty=40000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+--- Bit 31 ---
+Command: /home/karem.caetano/ci-expert-fase2/results/alu_uvm/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +FAULT_BIT=31 +ntb_random_seed=42 -l results/fault_injection/campaign_20261217_231239/bit_31.log
+[FAULT_INJECTION] Bit=31
+[FAULT_INJECTION] Original=00000014 Faulty=80000014
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1

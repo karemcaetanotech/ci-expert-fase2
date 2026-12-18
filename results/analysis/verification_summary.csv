@@ -1,6 +1,7 @@
 experiment,vectors,passed,failed,functional_coverage,cpu_seconds
-directed,22,22,0,100.00,0.30
+directed_baseline,22,22,0,100.00,0.38
 random_before_balance,1000,1000,0,75.66,0.56
 random_balanced,1000,1000,0,100.00,0.60
 random_balanced,10000,10000,0,100.00,1.95
 random_balanced,100000,100000,0,100.00,17.49
+directed_final,22,22,0,100.00,0.30

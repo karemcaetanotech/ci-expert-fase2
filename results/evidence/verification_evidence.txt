@@ -1,0 +1,42 @@
+========================================
+results/baseline_directed_22/simulation.log
+UVM_INFO verification/alu_coverage.sv(91) @ 440000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=22 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.380 seconds;       Data structure size:   0.6Mb
+========================================
+results/experiments/random_1000_seed_42_before_balance/simulation.log
+UVM_INFO verification/alu_coverage.sv(91) @ 20000000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 75.66%
+UVM_INFO verification/alu_scoreboard.sv(114) @ 20000000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.560 seconds;       Data structure size:   0.6Mb
+========================================
+results/experiments/random_1000_seed_42/simulation.log
+UVM_INFO verification/alu_coverage.sv(91) @ 20000000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/alu_scoreboard.sv(114) @ 20000000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.600 seconds;       Data structure size:   0.6Mb
+========================================
+results/experiments/random_10000_seed_42/simulation.log
+UVM_INFO verification/alu_coverage.sv(91) @ 200000000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/alu_scoreboard.sv(114) @ 200000000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=10000 | PASSED=10000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      1.950 seconds;       Data structure size:   0.6Mb
+========================================
+results/experiments/random_100000_seed_42/simulation.log
+UVM_INFO verification/alu_coverage.sv(91) @ 2000000000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/alu_scoreboard.sv(114) @ 2000000000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=100000 | PASSED=100000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:     17.490 seconds;       Data structure size:   0.6Mb
+========================================
+results/validation_final/simulation.log
+UVM_INFO verification/alu_coverage.sv(91) @ 440000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=22 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.300 seconds;       Data structure size:   0.6Mb
