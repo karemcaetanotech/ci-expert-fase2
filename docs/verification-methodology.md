@@ -1,161 +1,181 @@
-# RVX Functional Verification Methodology
+# Verification and Fault Injection Methodology
 
-## 1. Research Title
+## 1. Research Objective
 
-Coverage-Driven UVM-Based Functional
-Verification of the RVX RISC-V Processor.
+Develop a coverage-driven UVM verification methodology
+for the 32-bit ALU derived from the RVX RISC-V processor.
 
-## 2. Research Objective
+## 2. Device Under Test
 
-Develop and evaluate a systematic,
-reusable and coverage-driven functional
-verification methodology for the RVX
-RISC-V processor.
+The DUT is an isolated ALU wrapper reproducing
+arithmetic and logical operations extracted from
+the original RVX RTL.
 
-## 3. Specific Objectives
+## 3. Verification Architecture
 
-- Analyze the RVX RTL implementation.
-- Identify functional requirements.
-- Develop verification plans.
-- Implement reusable UVM components.
-- Execute directed and constrained-random tests.
-- Measure functional and code coverage.
-- Identify functional discrepancies.
-- Document reproducible experimental results.
+The SystemVerilog UVM environment includes:
 
-## 4. Initial Scope
-
-The initial verification scope focuses
-on the 32-bit Arithmetic and Logic Unit.
-
-The directed test suite contains:
-
-- 19 RV32I arithmetic and logic instructions.
-- 10 register-based instructions.
-- 9 immediate-based instructions.
-- 3 additional boundary test cases.
-- 22 directed test cases in total.
-
-## 5. UVM Architecture
-
-The verification environment includes:
-
-- Sequence Item
-- Sequence
+- Transaction
+- Directed sequence
+- Constrained-random sequence
 - Sequencer
 - Driver
 - Monitor
 - Scoreboard
+- Functional coverage subscriber
 - Agent
 - Environment
-- Test
-- Functional Coverage
-- SystemVerilog Interface
-- Testbench Top
+- Testbench
 
-## 6. Verification Workflow
+## 4. Directed Verification
 
-1. RTL and ISA analysis.
-2. Requirements identification.
-3. Verification plan development.
-4. UVM environment implementation.
-5. Compilation and simulation.
-6. Results and coverage analysis.
-7. Debugging and test refinement.
-8. Results documentation.
-9. Expansion to additional components.
-10. Integrated processor verification.
+The directed sequence contains 22 test vectors,
+including arithmetic, logical, shift and boundary
+condition tests.
 
-![Verification Flow](rvx-functional-verification-flow.png)
+The final fault-free validation produced:
 
-## 7. Verification Metrics
+- Total: 22
+- Passed: 22
+- Failed: 0
+- Functional coverage: 100%
+- UVM warnings: 0
+- UVM errors: 0
+- UVM fatal errors: 0
 
-- Number of planned test cases.
-- Number of executed test cases.
-- Number of passed tests.
-- Number of failed tests.
-- Functional coverage.
-- Line coverage.
-- Branch coverage.
-- Condition coverage.
-- Toggle coverage.
-- Simulation execution time.
-- Requirements coverage.
+## 5. Constrained-Random Verification
 
-## 8. Planned Component Expansion
+Random stimulus generation was evaluated using
+1000, 10000 and 100000 test vectors.
 
-- Arithmetic and Logic Unit.
-- Immediate Generator.
-- Instruction Decoder.
-- Branch Decision Logic.
-- Register File.
-- Writeback Multiplexer.
-- Program Counter.
-- Load Unit.
-- Store Unit.
-- Control and Status Registers.
+The random seed was fixed at 42.
 
-The final scope will depend on available
-resources and experimental feasibility.
+Stimulus balancing was introduced to improve
+the distribution of legal operation and operand
+source combinations.
 
-## 9. Experimental Methodology
+## 6. Functional Coverage
 
-Directed testing will establish the
-initial functional baseline.
+The coverage model evaluates:
 
-Constrained-random testing will be
-introduced to evaluate coverage growth
-and explore additional input combinations.
+- ALU operation
+- Operand source
+- Operation and operand source cross coverage
+- Shift amount categories
 
-Results will be collected and compared
-using reproducible simulation configurations.
+The illegal SUB immediate combination is excluded.
 
-## 10. Scientific Contribution
+Functional coverage improved from 75.66% to 100%
+after stimulus balancing for 1000 vectors.
 
-The proposed contribution is a reusable
-verification methodology supported by
-requirements traceability, quantitative
-coverage metrics and experimental evaluation.
+## 7. Structural Coverage
 
-Its novelty and effectiveness must be
-established through literature review
-and experimental results.
+Structural coverage was evaluated using Synopsys
+VCS and URG.
 
-## 11. Limitations
+The evaluated metrics include:
 
-The current ALU wrapper reproduces logic
-extracted from the original RVX RTL.
+- Line coverage
+- Condition coverage
+- Branch coverage
+- Toggle coverage
 
-Isolated wrapper verification does not
-replace verification of the integrated
-processor implementation.
+The 100000-vector experiment achieved 100%
+in these reported metrics for the ALU wrapper.
 
-Compilation, simulation and coverage
-measurements remain pending.
+## 8. Fault Injection
+
+Transient single-bit faults were modeled using
+SystemVerilog force and release statements.
+
+The target was the internal second ALU operand.
+
+Each experiment inverted one of its 32 bits
+during the first ADD transaction.
+
+The fault was released after the sampling edge.
+
+## 9. Fault Detection
+
+The UVM scoreboard compares the observed output
+against the expected fault-free result.
+
+A mismatch indicates an observable error.
+
+The original campaign detected all 32 injected
+faults under the selected experimental conditions.
+
+## 10. Experimental Reproducibility
+
+The fault campaign was automated using Bash.
+
+A Python analysis script validates:
+
+- Selected fault bit
+- Single-bit inversion
+- Fault release
+- Expected scoreboard summary
+
+The repeated campaign validated 32 of 32 experiments.
+
+## 11. Experimental Results
+
+| Vectors | Passed | Failed | Coverage | CPU Time |
+|---:|---:|---:|---:|---:|
+| 22 | 22 | 0 | 100% | 0.30 s |
+| 1000 unbalanced | 1000 | 0 | 75.66% | 0.56 s |
+| 1000 balanced | 1000 | 0 | 100% | 0.60 s |
+| 10000 | 10000 | 0 | 100% | 1.95 s |
+| 100000 | 100000 | 0 | 100% | 17.49 s |
+
+CPU times are individual simulation measurements.
 
 ## 12. Tools
 
 - SystemVerilog
-- UVM
-- Synopsys VCS
-- Synopsys Verdi
+- UVM 1.2
+- Synopsys VCS W-2024.09-SP2-3
+- Synopsys URG
 - CADMICRO/UFRGS
-- Git
-- GitHub
-- Visual Studio Code
-- Draw.io
+- Python 3
+- Matplotlib
+- Bash
+- Git and GitHub
 
-## 13. Future Work
+## 13. Limitations
 
-Fault injection and comparative analysis
-of RVX Golden, GTMR and DTMR architectures
-will be considered in future research.
+The results apply to the isolated ALU wrapper
+and the implemented coverage model.
 
-The current priority is functional
-verification of the RVX processor.
+The fault campaign targets one combinational
+signal during one specific transaction.
 
-## 14. Current Status
+The observed detection rate cannot be generalized
+to the complete processor or physical SEUs.
 
-Initial UVM implementation prepared.
+Random experiments used a single fixed seed.
 
-Experimental validation pending.
+CPU measurements do not establish statistical
+performance variability.
+
+## 14. Future Work
+
+- Integration with the complete RVX processor
+- Multiple random seeds
+- Additional fault locations and operations
+- Fault masking and propagation analysis
+- Comparative evaluation of Golden, GTMR and DTMR
+
+The final research scope remains subject to
+academic supervision and approval.
+
+## 15. Current Status
+
+ALU functional verification completed.
+
+Initial fault injection campaign completed.
+
+Repeated fault campaign validated.
+
+Scientific documentation in preparation.
+
