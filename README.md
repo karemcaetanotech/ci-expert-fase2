@@ -23,6 +23,8 @@ and single-bit fault injection.
 
 ## Verification Architecture
 
+![UVM Verification Architecture](docs/arquitetura-uvm-alu-rvx.png)
+
 - SystemVerilog RTL and interface
 - UVM transaction and sequence
 - Constrained-random stimulus generation
