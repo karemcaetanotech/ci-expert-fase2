@@ -1,0 +1,24 @@
+========================================
+results/refactor_validation_20261225_212116/simulation.log
+Command: /home/karem.caetano/ci-expert-fase2/results/refactor_validation_20261225_212116/simv +UVM_TESTNAME=alu_test +ntb_random_seed=42 -cm line+cond+branch+tgl -cm_dir results/refactor_validation_20261225_212116/coverage.vdb -l results/refactor_validation_20261225_212116/simulation.log
+UVM_INFO verification/env/alu_coverage.sv(91) @ 440000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=22 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.400 seconds;       Data structure size:   0.6Mb
+========================================
+results/refactor_validation_20261225_212116/random_1000.log
+Command: /home/karem.caetano/ci-expert-fase2/results/refactor_validation_20261225_212116/simv +UVM_TESTNAME=alu_test +RANDOM_TEST +NUM_VECTORS=1000 +ntb_random_seed=42 -cm line+cond+branch+tgl -cm_dir results/refactor_validation_20261225_212116/random_1000.vdb -l results/refactor_validation_20261225_212116/random_1000.log
+UVM_INFO verification/env/alu_coverage.sv(91) @ 20000000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/alu_scoreboard.sv(114) @ 20000000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.580 seconds;       Data structure size:   0.6Mb
+========================================
+results/refactor_validation_20261225_212116/fault.log
+Command: /home/karem.caetano/ci-expert-fase2/results/refactor_validation_20261225_212116/simv +UVM_TESTNAME=alu_test +FAULT_INJECTION +ntb_random_seed=42 -cm_dir results/refactor_validation_20261225_212116/fault.vdb -l results/refactor_validation_20261225_212116/fault.log
+UVM_INFO verification/env/alu_coverage.sv(91) @ 440000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=21 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+CPU Time:      0.300 seconds;       Data structure size:   0.6Mb
