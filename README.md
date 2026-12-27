@@ -1,4 +1,4 @@
-# Coverage-Driven UVM Verification and Fault Injection of an RVX RISC-V ALU
+# Coverage-Driven UVM Verification and Fault Injection of RVX RISC-V Functional Units
 
 ## Research Context
 
@@ -136,3 +136,44 @@ Golden, GTMR and DTMR architectures.
 - Scientific paper: in preparation
 - Scientific poster: in preparation
 
+
+
+## Immediate Generator Verification
+
+The Immediate Generator was verified directly within the original
+RVX RTL using hierarchical stimulus injection and an independent
+reference model.
+
+| Experiment | Vectors | Passed | Coverage | CPU Time |
+|---|---:|---:|---:|---:|
+| Directed RTL baseline | 19 | 19 | N/A | 0.23 s |
+| UVM directed | 29 | 29 | 100% | 0.50 s |
+| Random | 1000 | 1000 | 60.62% | 0.49 s |
+| Random | 10000 | 10000 | 65.62% | 0.98 s |
+| Random | 100000 | 100000 | 83.12% | 6.43 s |
+| Hybrid | 1029 | 1029 | 100% | 0.43 s |
+| Final directed | 29 | 29 | 100% | 0.34 s |
+
+The random and hybrid experiments used seed 42.
+
+### Fault Injection
+
+A 32-bit single-bit fault injection campaign was performed on
+the internal I-Type immediate signal.
+
+- Injected faults: 32
+- Detected faults: 32
+- Detection rate for the evaluated campaign: 100%
+
+### Experimental Analysis
+
+![Immediate Generator Coverage](results/analysis/immediate/coverage_comparison.png)
+
+![Verification Scalability](results/analysis/immediate/scalability.png)
+
+### Limitations
+
+Functional coverage refers to the defined coverage bins.
+Hierarchical stimulus injection isolates the target functional
+unit and does not constitute integrated processor verification.
+Fault detection results apply only to the evaluated fault model.

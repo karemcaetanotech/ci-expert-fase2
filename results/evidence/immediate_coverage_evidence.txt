@@ -1,0 +1,484 @@
+==============================
+dashboard.txt
+Dashboard
+
+Date: Sun Dec 27 03:18:39 2026
+
+User: karem.caetano
+
+Version: W-2024.09-SP2-3
+Command line: urg -dir results/immediate_uvm/coverage.vdb -report results/immediate_uvm/coverage_report -format text
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH GROUP
+ 35.27  11.21  26.20  23.46  15.47 100.00
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances
+SCORE  LINE   COND   TOGGLE BRANCH NAME
+ 23.36  17.61  28.59  23.52  23.72 imm_tb_top
+  3.62   5.78   4.04   0.00   4.66 uvm_custom_install_verdi_recording
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH
+ 19.09  11.21  26.20  23.46  15.47
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary
+SCORE  INST SCORE WEIGHT
+100.00 100.00     1
+
+==============================
+modlist.txt
+Design Module List
+
+Total Module Definition Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH
+ 19.09  11.21  26.20  23.46  15.47
+
+
+Total modules in report: 4
+-------------------------------------------------------------------------------
+SCORE  LINE   COND   TOGGLE BRANCH NAME
+  3.62   5.78   4.04   0.00   4.66 uvm_custom_install_verdi_recording
+ 21.97  15.70  28.59  19.88  23.72 rvx_core
+100.00 100.00 --     100.00 --     imm_tb_top
+100.00 --     --     100.00 --     imm_if
+
+==============================
+grpinfo.txt
+Group : imm_pkg::imm_coverage::imm_cg
+
+===============================================================================
+Group : imm_pkg::imm_coverage::imm_cg
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING
+100.00 100.00    1      100    1        1            64           64
+
+
+Source File(s) :
+
+/home/karem.caetano/ci-expert-fase2/verification/env/imm_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME
+100.00 1      100    1        64           64            imm_tb_top.me.obj.imm_cg
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   imm_pkg::imm_coverage::imm_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT
+Variables 37       0         37      100.00
+
+
+Variables for Group  imm_pkg::imm_coverage::imm_cg
+
+
+VARIABLE        EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT
+cp_format       8        0         8       100.00  100  1      1        0
+cp_i            5        0         5       100.00  100  1      1        0
+cp_s            5        0         5       100.00  100  1      1        0
+cp_b            5        0         5       100.00  100  1      1        0
+cp_u            4        0         4       100.00  100  1      1        0
+cp_j            5        0         5       100.00  100  1      1        0
+cp_csr          3        0         3       100.00  100  1      1        0
+cp_default_sign 2        0         2       100.00  100  1      1        0
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_format
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 8        0         8       100.00
+
+
+User Defined Bins for cp_format
+
+
+Bins
+
+NAME        COUNT AT LEAST
+selectors_0 1     1
+selectors_1 5     1
+selectors_2 5     1
+selectors_3 5     1
+selectors_4 4     1
+selectors_5 5     1
+selectors_6 3     1
+selectors_7 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_i
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_i
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_s
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_s
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_b
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_b
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_u
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 4        0         4       100.00
+
+
+User Defined Bins for cp_u
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_j
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_j
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_csr
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 3        0         3       100.00
+
+
+User Defined Bins for cp_csr
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_default_sign
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 2        0         2       100.00
+
+
+User Defined Bins for cp_default_sign
+
+
+Bins
+
+NAME        COUNT AT LEAST
+negative    1     1
+nonnegative 1     1
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : imm_tb_top.me.obj.imm_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING
+100.00 1      100    1        64           64
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME
+100.00 100.00    1      100    1        1            64           64                    imm_pkg::imm_coverage::imm_cg
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   imm_tb_top.me.obj.imm_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT
+Variables 37       0         37      100.00
+
+
+Variables for Group Instance  imm_tb_top.me.obj.imm_cg
+
+
+VARIABLE        EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT
+cp_format       8        0         8       100.00  100  1      1        0
+cp_i            5        0         5       100.00  100  1      1        0
+cp_s            5        0         5       100.00  100  1      1        0
+cp_b            5        0         5       100.00  100  1      1        0
+cp_u            4        0         4       100.00  100  1      1        0
+cp_j            5        0         5       100.00  100  1      1        0
+cp_csr          3        0         3       100.00  100  1      1        0
+cp_default_sign 2        0         2       100.00  100  1      1        0
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_format
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 8        0         8       100.00
+
+
+User Defined Bins for cp_format
+
+
+Bins
+
+NAME        COUNT AT LEAST
+selectors_0 1     1
+selectors_1 5     1
+selectors_2 5     1
+selectors_3 5     1
+selectors_4 4     1
+selectors_5 5     1
+selectors_6 3     1
+selectors_7 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_i
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_i
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_s
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_s
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_b
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_b
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_u
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 4        0         4       100.00
+
+
+User Defined Bins for cp_u
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_j
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_j
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_csr
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 3        0         3       100.00
+
+
+User Defined Bins for cp_csr
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_default_sign
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 2        0         2       100.00
+
+
+User Defined Bins for cp_default_sign
+
+
+Bins
+
+NAME        COUNT AT LEAST
+negative    1     1
+nonnegative 1     1

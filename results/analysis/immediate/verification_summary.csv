@@ -1,0 +1,7 @@
+experiment,vectors,passed,failed,coverage,cpu_seconds
+Directed 29,29,29,0,100.0,0.5
+Random 1K,1000,1000,0,60.62,0.49
+Random 10K,10000,10000,0,65.62,0.98
+Random 100K,100000,100000,0,83.12,6.43
+Hybrid 1029,1029,1029,0,100.0,0.43
+Final 29,29,29,0,100.0,0.34

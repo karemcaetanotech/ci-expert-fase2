@@ -1,0 +1,160 @@
+========== BIT 0 ==========
+[FAULT_INJECTION] BIT=0 ORIGINAL=000007ff FAULTY=000007fe
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000007fe
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 1 ==========
+[FAULT_INJECTION] BIT=1 ORIGINAL=000007ff FAULTY=000007fd
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000007fd
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 2 ==========
+[FAULT_INJECTION] BIT=2 ORIGINAL=000007ff FAULTY=000007fb
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000007fb
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 3 ==========
+[FAULT_INJECTION] BIT=3 ORIGINAL=000007ff FAULTY=000007f7
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000007f7
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 4 ==========
+[FAULT_INJECTION] BIT=4 ORIGINAL=000007ff FAULTY=000007ef
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000007ef
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 5 ==========
+[FAULT_INJECTION] BIT=5 ORIGINAL=000007ff FAULTY=000007df
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000007df
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 6 ==========
+[FAULT_INJECTION] BIT=6 ORIGINAL=000007ff FAULTY=000007bf
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000007bf
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 7 ==========
+[FAULT_INJECTION] BIT=7 ORIGINAL=000007ff FAULTY=0000077f
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=0000077f
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 8 ==========
+[FAULT_INJECTION] BIT=8 ORIGINAL=000007ff FAULTY=000006ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000006ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 9 ==========
+[FAULT_INJECTION] BIT=9 ORIGINAL=000007ff FAULTY=000005ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000005ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 10 ==========
+[FAULT_INJECTION] BIT=10 ORIGINAL=000007ff FAULTY=000003ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000003ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 11 ==========
+[FAULT_INJECTION] BIT=11 ORIGINAL=000007ff FAULTY=00000fff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=00000fff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 12 ==========
+[FAULT_INJECTION] BIT=12 ORIGINAL=000007ff FAULTY=000017ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000017ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 13 ==========
+[FAULT_INJECTION] BIT=13 ORIGINAL=000007ff FAULTY=000027ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000027ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 14 ==========
+[FAULT_INJECTION] BIT=14 ORIGINAL=000007ff FAULTY=000047ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000047ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 15 ==========
+[FAULT_INJECTION] BIT=15 ORIGINAL=000007ff FAULTY=000087ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000087ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 16 ==========
+[FAULT_INJECTION] BIT=16 ORIGINAL=000007ff FAULTY=000107ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000107ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 17 ==========
+[FAULT_INJECTION] BIT=17 ORIGINAL=000007ff FAULTY=000207ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000207ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 18 ==========
+[FAULT_INJECTION] BIT=18 ORIGINAL=000007ff FAULTY=000407ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000407ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 19 ==========
+[FAULT_INJECTION] BIT=19 ORIGINAL=000007ff FAULTY=000807ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=000807ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 20 ==========
+[FAULT_INJECTION] BIT=20 ORIGINAL=000007ff FAULTY=001007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=001007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 21 ==========
+[FAULT_INJECTION] BIT=21 ORIGINAL=000007ff FAULTY=002007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=002007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 22 ==========
+[FAULT_INJECTION] BIT=22 ORIGINAL=000007ff FAULTY=004007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=004007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 23 ==========
+[FAULT_INJECTION] BIT=23 ORIGINAL=000007ff FAULTY=008007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=008007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 24 ==========
+[FAULT_INJECTION] BIT=24 ORIGINAL=000007ff FAULTY=010007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=010007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 25 ==========
+[FAULT_INJECTION] BIT=25 ORIGINAL=000007ff FAULTY=020007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=020007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 26 ==========
+[FAULT_INJECTION] BIT=26 ORIGINAL=000007ff FAULTY=040007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=040007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 27 ==========
+[FAULT_INJECTION] BIT=27 ORIGINAL=000007ff FAULTY=080007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=080007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 28 ==========
+[FAULT_INJECTION] BIT=28 ORIGINAL=000007ff FAULTY=100007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=100007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 29 ==========
+[FAULT_INJECTION] BIT=29 ORIGINAL=000007ff FAULTY=200007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=200007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 30 ==========
+[FAULT_INJECTION] BIT=30 ORIGINAL=000007ff FAULTY=400007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=400007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
+========== BIT 31 ==========
+[FAULT_INJECTION] BIT=31 ORIGINAL=000007ff FAULTY=800007ff
+UVM_ERROR verification/env/imm_scoreboard.sv(33) @ 15000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] FAIL | EXPECTED=000007ff ACTUAL=800007ff
+[FAULT_INJECTION] Fault released
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=28 | FAILED=1
