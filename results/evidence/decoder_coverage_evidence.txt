@@ -1,0 +1,580 @@
+========================================
+dashboard.txt
+Dashboard
+
+Date: Sun Dec 27 15:25:13 2026
+
+User: karem.caetano
+
+Version: W-2024.09-SP2-3
+Command line: urg -dir results/decoder_uvm/coverage.vdb -report results/decoder_uvm/coverage_report -format text
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH GROUP
+ 40.85  16.21  49.07  14.76  24.22 100.00
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances
+SCORE  LINE   COND   TOGGLE BRANCH NAME
+ 34.10  28.57  53.91  14.80  39.13 dec_tb_top
+  3.62   5.78   4.04   0.00   4.66 uvm_custom_install_verdi_recording
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH
+ 26.06  16.21  49.07  14.76  24.22
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary
+SCORE  INST SCORE WEIGHT
+100.00 100.00     1
+
+========================================
+modlist.txt
+Design Module List
+
+Total Module Definition Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH
+ 26.06  16.21  49.07  14.76  24.22
+
+
+Total modules in report: 4
+-------------------------------------------------------------------------------
+SCORE  LINE   COND   TOGGLE BRANCH NAME
+  3.62   5.78   4.04   0.00   4.66 uvm_custom_install_verdi_recording
+ 33.19  27.33  53.91  12.41  39.13 rvx_core
+ 82.65 --     --      82.65 --     dec_if
+ 87.12 100.00 --      74.24 --     dec_tb_top
+
+========================================
+grpinfo.txt
+Group : dec_pkg::dec_coverage::dec_cg
+
+===============================================================================
+Group : dec_pkg::dec_coverage::dec_cg
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING
+100.00 100.00    1      100    1        1            64           64
+
+
+Source File(s) :
+
+/home/karem.caetano/ci-expert-fase2/verification/env/dec_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME
+100.00 1      100    1        64           64            dec_tb_top.me.obj.dec_cg
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   dec_pkg::dec_coverage::dec_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT
+Variables 45       0         45      100.00
+Crosses   20       0         20      100.00
+
+
+Variables for Group  dec_pkg::dec_coverage::dec_cg
+
+
+VARIABLE        EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT
+cp_class        12       0         12      100.00  100  1      1        0
+cp_legality     2        0         2       100.00  100  1      1        0
+cp_format       6        0         6       100.00  100  1      1        0
+cp_op_funct3    8        0         8       100.00  100  1      1        0
+cp_opimm_funct3 8        0         8       100.00  100  1      1        0
+cp_system       5        0         5       100.00  100  1      1        0
+cp_arithmetic   4        0         4       100.00  100  1      1        0
+
+
+Crosses for Group  dec_pkg::dec_coverage::dec_cg
+
+
+CROSS          EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT
+class_legality 20       0         20      100.00  100  1      1        0
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_class
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 12       0         12      100.00
+
+
+User Defined Bins for cp_class
+
+
+Bins
+
+NAME       COUNT AT LEAST
+classes_0  12    1
+classes_1  11    1
+classes_2  2     1
+classes_3  2     1
+classes_4  2     1
+classes_5  1     1
+classes_6  2     1
+classes_7  1     1
+classes_8  1     1
+classes_9  2     1
+classes_10 5     1
+classes_11 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_legality
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 2        0         2       100.00
+
+
+User Defined Bins for cp_legality
+
+
+Bins
+
+NAME    COUNT AT LEAST
+invalid 9     1
+legal   33    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_format
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 6        0         6       100.00
+
+
+User Defined Bins for cp_format
+
+
+Bins
+
+NAME      COUNT AT LEAST
+formats_1 34    1
+formats_2 2     1
+formats_3 2     1
+formats_4 2     1
+formats_5 1     1
+formats_6 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_op_funct3
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 8        0         8       100.00
+
+
+User Defined Bins for cp_op_funct3
+
+
+Bins
+
+NAME         COUNT AT LEAST
+operations_0 3     1
+operations_1 1     1
+operations_2 1     1
+operations_3 1     1
+operations_4 1     1
+operations_5 2     1
+operations_6 1     1
+operations_7 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_opimm_funct3
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 8        0         8       100.00
+
+
+User Defined Bins for cp_opimm_funct3
+
+
+Bins
+
+NAME         COUNT AT LEAST
+operations_0 2     1
+operations_1 1     1
+operations_2 1     1
+operations_3 1     1
+operations_4 1     1
+operations_5 2     1
+operations_6 1     1
+operations_7 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_system
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_system
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_arithmetic
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 4        0         4       100.00
+
+
+User Defined Bins for cp_arithmetic
+
+
+Bins
+
+NAME   COUNT AT LEAST
+srai   1     1
+sra    1     1
+sub    1     1
+normal 18    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross class_legality
+
+
+Samples crossed: cp_class cp_legality
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+TOTAL                              20       0         20      100.00
+Automatically Generated Cross Bins 20       0         20      100.00
+User Defined Cross Bins            0        0         0
+
+
+Automatically Generated Cross Bins for class_legality
+
+
+Bins
+
+cp_class   cp_legality COUNT AT LEAST
+classes_0  invalid     1     1
+classes_0  legal       11    1
+classes_1  invalid     1     1
+classes_1  legal       10    1
+classes_2  invalid     1     1
+classes_2  legal       1     1
+classes_3  invalid     1     1
+classes_3  legal       1     1
+classes_4  invalid     1     1
+classes_4  legal       1     1
+classes_5  legal       1     1
+classes_6  invalid     1     1
+classes_6  legal       1     1
+classes_7  legal       1     1
+classes_8  legal       1     1
+classes_9  invalid     1     1
+classes_9  legal       1     1
+classes_10 invalid     1     1
+classes_10 legal       4     1
+classes_11 invalid     1     1
+
+
+User Defined Cross Bins for class_legality
+
+
+Excluded/Illegal bins
+
+NAME       COUNT STATUS
+no_invalid 0     Excluded
+no_valid   0     Excluded
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : dec_tb_top.me.obj.dec_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING
+100.00 1      100    1        64           64
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME
+100.00 100.00    1      100    1        1            64           64                    dec_pkg::dec_coverage::dec_cg
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   dec_tb_top.me.obj.dec_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT
+Variables 45       0         45      100.00
+Crosses   20       0         20      100.00
+
+
+Variables for Group Instance  dec_tb_top.me.obj.dec_cg
+
+
+VARIABLE        EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT
+cp_class        12       0         12      100.00  100  1      1        0
+cp_legality     2        0         2       100.00  100  1      1        0
+cp_format       6        0         6       100.00  100  1      1        0
+cp_op_funct3    8        0         8       100.00  100  1      1        0
+cp_opimm_funct3 8        0         8       100.00  100  1      1        0
+cp_system       5        0         5       100.00  100  1      1        0
+cp_arithmetic   4        0         4       100.00  100  1      1        0
+
+
+Crosses for Group Instance  dec_tb_top.me.obj.dec_cg
+
+
+CROSS          EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT
+class_legality 20       0         20      100.00  100  1      1        0
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_class
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 12       0         12      100.00
+
+
+User Defined Bins for cp_class
+
+
+Bins
+
+NAME       COUNT AT LEAST
+classes_0  12    1
+classes_1  11    1
+classes_2  2     1
+classes_3  2     1
+classes_4  2     1
+classes_5  1     1
+classes_6  2     1
+classes_7  1     1
+classes_8  1     1
+classes_9  2     1
+classes_10 5     1
+classes_11 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_legality
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 2        0         2       100.00
+
+
+User Defined Bins for cp_legality
+
+
+Bins
+
+NAME    COUNT AT LEAST
+invalid 9     1
+legal   33    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_format
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 6        0         6       100.00
+
+
+User Defined Bins for cp_format
+
+
+Bins
+
+NAME      COUNT AT LEAST
+formats_1 34    1
+formats_2 2     1
+formats_3 2     1
+formats_4 2     1
+formats_5 1     1
+formats_6 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_op_funct3
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 8        0         8       100.00
+
+
+User Defined Bins for cp_op_funct3
+
+
+Bins
+
+NAME         COUNT AT LEAST
+operations_0 3     1
+operations_1 1     1
+operations_2 1     1
+operations_3 1     1
+operations_4 1     1
+operations_5 2     1
+operations_6 1     1
+operations_7 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_opimm_funct3
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 8        0         8       100.00
+
+
+User Defined Bins for cp_opimm_funct3
+
+
+Bins
+
+NAME         COUNT AT LEAST
+operations_0 2     1
+operations_1 1     1
+operations_2 1     1
+operations_3 1     1
+operations_4 1     1
+operations_5 2     1
+operations_6 1     1
+operations_7 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_system
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 5        0         5       100.00
+
+
+User Defined Bins for cp_system
+
+
+Bins
+
+NAME    COUNT AT LEAST
+cases_0 1     1
+cases_1 1     1
+cases_2 1     1
+cases_3 1     1
+cases_4 1     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_arithmetic
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 4        0         4       100.00
+
+
+User Defined Bins for cp_arithmetic
+
+
+Bins
+
+NAME   COUNT AT LEAST
+srai   1     1
+sra    1     1
+sub    1     1
+normal 18    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross class_legality
+
+
+Samples crossed: cp_class cp_legality
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+TOTAL                              20       0         20      100.00
+Automatically Generated Cross Bins 20       0         20      100.00
+User Defined Cross Bins            0        0         0
+
+
+Automatically Generated Cross Bins for class_legality
+
+
+Bins
+
+cp_class   cp_legality COUNT AT LEAST
+classes_0  invalid     1     1
+classes_0  legal       11    1
+classes_1  invalid     1     1
+classes_1  legal       10    1
+classes_2  invalid     1     1
+classes_2  legal       1     1
+classes_3  invalid     1     1
+classes_3  legal       1     1
+classes_4  invalid     1     1
+classes_4  legal       1     1
+classes_5  legal       1     1
+classes_6  invalid     1     1
+classes_6  legal       1     1
+classes_7  legal       1     1
+classes_8  legal       1     1
+classes_9  invalid     1     1
+classes_9  legal       1     1
+classes_10 invalid     1     1
+classes_10 legal       4     1
+classes_11 invalid     1     1
+
+
+User Defined Cross Bins for class_legality
+
+
+Excluded/Illegal bins
+
+NAME       COUNT STATUS
+no_invalid 0     Excluded
+no_valid   0     Excluded

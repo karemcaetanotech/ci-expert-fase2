@@ -1,0 +1,751 @@
+========================================
+OBSERVABILITY LEVEL: baseline
+BIT=0 EXIT=0
+BIT=1 EXIT=0
+BIT=2 EXIT=0
+BIT=3 EXIT=0
+BIT=4 EXIT=0
+BIT=5 EXIT=0
+BIT=6 EXIT=0
+BIT=7 EXIT=0
+BIT=8 EXIT=0
+BIT=9 EXIT=0
+BIT=10 EXIT=0
+BIT=11 EXIT=0
+BIT=12 EXIT=0
+BIT=13 EXIT=0
+BIT=14 EXIT=0
+BIT=15 EXIT=0
+BIT=16 EXIT=0
+BIT=17 EXIT=0
+BIT=18 EXIT=0
+BIT=19 EXIT=0
+BIT=20 EXIT=0
+BIT=21 EXIT=0
+BIT=22 EXIT=0
+BIT=23 EXIT=0
+BIT=24 EXIT=0
+BIT=25 EXIT=0
+BIT=26 EXIT=0
+BIT=27 EXIT=0
+BIT=28 EXIT=0
+BIT=29 EXIT=0
+BIT=30 EXIT=0
+BIT=31 EXIT=0
+--- BIT 0 ---
+[FAULT_INJECTION] BIT=0 ORIGINAL=002081b3 FAULTY=002081b2
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 1 ---
+[FAULT_INJECTION] BIT=1 ORIGINAL=002081b3 FAULTY=002081b1
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 2 ---
+[FAULT_INJECTION] BIT=2 ORIGINAL=002081b3 FAULTY=002081b7
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=080 FORMAT EXP=1 ACT=4 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 3 ---
+[FAULT_INJECTION] BIT=3 ORIGINAL=002081b3 FAULTY=002081bb
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 4 ---
+[FAULT_INJECTION] BIT=4 ORIGINAL=002081b3 FAULTY=002081a3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=008 FORMAT EXP=1 ACT=2 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 5 ---
+[FAULT_INJECTION] BIT=5 ORIGINAL=002081b3 FAULTY=00208193
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=002 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 6 ---
+[FAULT_INJECTION] BIT=6 ORIGINAL=002081b3 FAULTY=002081f3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=400 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 7 ---
+[FAULT_INJECTION] BIT=7 ORIGINAL=002081b3 FAULTY=00208133
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 8 ---
+[FAULT_INJECTION] BIT=8 ORIGINAL=002081b3 FAULTY=002080b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 9 ---
+[FAULT_INJECTION] BIT=9 ORIGINAL=002081b3 FAULTY=002083b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 10 ---
+[FAULT_INJECTION] BIT=10 ORIGINAL=002081b3 FAULTY=002085b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 11 ---
+[FAULT_INJECTION] BIT=11 ORIGINAL=002081b3 FAULTY=002089b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 12 ---
+[FAULT_INJECTION] BIT=12 ORIGINAL=002081b3 FAULTY=002091b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 13 ---
+[FAULT_INJECTION] BIT=13 ORIGINAL=002081b3 FAULTY=0020a1b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 14 ---
+[FAULT_INJECTION] BIT=14 ORIGINAL=002081b3 FAULTY=0020c1b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 15 ---
+[FAULT_INJECTION] BIT=15 ORIGINAL=002081b3 FAULTY=002001b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 16 ---
+[FAULT_INJECTION] BIT=16 ORIGINAL=002081b3 FAULTY=002181b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 17 ---
+[FAULT_INJECTION] BIT=17 ORIGINAL=002081b3 FAULTY=002281b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 18 ---
+[FAULT_INJECTION] BIT=18 ORIGINAL=002081b3 FAULTY=002481b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 19 ---
+[FAULT_INJECTION] BIT=19 ORIGINAL=002081b3 FAULTY=002881b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 20 ---
+[FAULT_INJECTION] BIT=20 ORIGINAL=002081b3 FAULTY=003081b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 21 ---
+[FAULT_INJECTION] BIT=21 ORIGINAL=002081b3 FAULTY=000081b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 22 ---
+[FAULT_INJECTION] BIT=22 ORIGINAL=002081b3 FAULTY=006081b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 23 ---
+[FAULT_INJECTION] BIT=23 ORIGINAL=002081b3 FAULTY=00a081b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 24 ---
+[FAULT_INJECTION] BIT=24 ORIGINAL=002081b3 FAULTY=012081b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 25 ---
+[FAULT_INJECTION] BIT=25 ORIGINAL=002081b3 FAULTY=022081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 26 ---
+[FAULT_INJECTION] BIT=26 ORIGINAL=002081b3 FAULTY=042081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 27 ---
+[FAULT_INJECTION] BIT=27 ORIGINAL=002081b3 FAULTY=082081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 28 ---
+[FAULT_INJECTION] BIT=28 ORIGINAL=002081b3 FAULTY=102081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 29 ---
+[FAULT_INJECTION] BIT=29 ORIGINAL=002081b3 FAULTY=202081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 30 ---
+[FAULT_INJECTION] BIT=30 ORIGINAL=002081b3 FAULTY=402081b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 31 ---
+[FAULT_INJECTION] BIT=31 ORIGINAL=002081b3 FAULTY=802081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+OBSERVABILITY LEVEL: registers
+BIT=0 EXIT=0
+BIT=1 EXIT=0
+BIT=2 EXIT=0
+BIT=3 EXIT=0
+BIT=4 EXIT=0
+BIT=5 EXIT=0
+BIT=6 EXIT=0
+BIT=7 EXIT=0
+BIT=8 EXIT=0
+BIT=9 EXIT=0
+BIT=10 EXIT=0
+BIT=11 EXIT=0
+BIT=12 EXIT=0
+BIT=13 EXIT=0
+BIT=14 EXIT=0
+BIT=15 EXIT=0
+BIT=16 EXIT=0
+BIT=17 EXIT=0
+BIT=18 EXIT=0
+BIT=19 EXIT=0
+BIT=20 EXIT=0
+BIT=21 EXIT=0
+BIT=22 EXIT=0
+BIT=23 EXIT=0
+BIT=24 EXIT=0
+BIT=25 EXIT=0
+BIT=26 EXIT=0
+BIT=27 EXIT=0
+BIT=28 EXIT=0
+BIT=29 EXIT=0
+BIT=30 EXIT=0
+BIT=31 EXIT=0
+--- BIT 0 ---
+[FAULT_INJECTION] BIT=0 ORIGINAL=002081b3 FAULTY=002081b2
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 1 ---
+[FAULT_INJECTION] BIT=1 ORIGINAL=002081b3 FAULTY=002081b1
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 2 ---
+[FAULT_INJECTION] BIT=2 ORIGINAL=002081b3 FAULTY=002081b7
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=080 FORMAT EXP=1 ACT=4 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 3 ---
+[FAULT_INJECTION] BIT=3 ORIGINAL=002081b3 FAULTY=002081bb
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 4 ---
+[FAULT_INJECTION] BIT=4 ORIGINAL=002081b3 FAULTY=002081a3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=008 FORMAT EXP=1 ACT=2 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 5 ---
+[FAULT_INJECTION] BIT=5 ORIGINAL=002081b3 FAULTY=00208193
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=002 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 6 ---
+[FAULT_INJECTION] BIT=6 ORIGINAL=002081b3 FAULTY=002081f3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=400 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 7 ---
+[FAULT_INJECTION] BIT=7 ORIGINAL=002081b3 FAULTY=00208133
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 8 ---
+[FAULT_INJECTION] BIT=8 ORIGINAL=002081b3 FAULTY=002080b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 9 ---
+[FAULT_INJECTION] BIT=9 ORIGINAL=002081b3 FAULTY=002083b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 10 ---
+[FAULT_INJECTION] BIT=10 ORIGINAL=002081b3 FAULTY=002085b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 11 ---
+[FAULT_INJECTION] BIT=11 ORIGINAL=002081b3 FAULTY=002089b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 12 ---
+[FAULT_INJECTION] BIT=12 ORIGINAL=002081b3 FAULTY=002091b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 13 ---
+[FAULT_INJECTION] BIT=13 ORIGINAL=002081b3 FAULTY=0020a1b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 14 ---
+[FAULT_INJECTION] BIT=14 ORIGINAL=002081b3 FAULTY=0020c1b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 15 ---
+[FAULT_INJECTION] BIT=15 ORIGINAL=002081b3 FAULTY=002001b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 16 ---
+[FAULT_INJECTION] BIT=16 ORIGINAL=002081b3 FAULTY=002181b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 17 ---
+[FAULT_INJECTION] BIT=17 ORIGINAL=002081b3 FAULTY=002281b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 18 ---
+[FAULT_INJECTION] BIT=18 ORIGINAL=002081b3 FAULTY=002481b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 19 ---
+[FAULT_INJECTION] BIT=19 ORIGINAL=002081b3 FAULTY=002881b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 20 ---
+[FAULT_INJECTION] BIT=20 ORIGINAL=002081b3 FAULTY=003081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 21 ---
+[FAULT_INJECTION] BIT=21 ORIGINAL=002081b3 FAULTY=000081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 22 ---
+[FAULT_INJECTION] BIT=22 ORIGINAL=002081b3 FAULTY=006081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 23 ---
+[FAULT_INJECTION] BIT=23 ORIGINAL=002081b3 FAULTY=00a081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 24 ---
+[FAULT_INJECTION] BIT=24 ORIGINAL=002081b3 FAULTY=012081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 25 ---
+[FAULT_INJECTION] BIT=25 ORIGINAL=002081b3 FAULTY=022081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 26 ---
+[FAULT_INJECTION] BIT=26 ORIGINAL=002081b3 FAULTY=042081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 27 ---
+[FAULT_INJECTION] BIT=27 ORIGINAL=002081b3 FAULTY=082081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 28 ---
+[FAULT_INJECTION] BIT=28 ORIGINAL=002081b3 FAULTY=102081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 29 ---
+[FAULT_INJECTION] BIT=29 ORIGINAL=002081b3 FAULTY=202081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 30 ---
+[FAULT_INJECTION] BIT=30 ORIGINAL=002081b3 FAULTY=402081b3
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+--- BIT 31 ---
+[FAULT_INJECTION] BIT=31 ORIGINAL=002081b3 FAULTY=802081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+OBSERVABILITY LEVEL: full
+BIT=0 EXIT=0
+BIT=1 EXIT=0
+BIT=2 EXIT=0
+BIT=3 EXIT=0
+BIT=4 EXIT=0
+BIT=5 EXIT=0
+BIT=6 EXIT=0
+BIT=7 EXIT=0
+BIT=8 EXIT=0
+BIT=9 EXIT=0
+BIT=10 EXIT=0
+BIT=11 EXIT=0
+BIT=12 EXIT=0
+BIT=13 EXIT=0
+BIT=14 EXIT=0
+BIT=15 EXIT=0
+BIT=16 EXIT=0
+BIT=17 EXIT=0
+BIT=18 EXIT=0
+BIT=19 EXIT=0
+BIT=20 EXIT=0
+BIT=21 EXIT=0
+BIT=22 EXIT=0
+BIT=23 EXIT=0
+BIT=24 EXIT=0
+BIT=25 EXIT=0
+BIT=26 EXIT=0
+BIT=27 EXIT=0
+BIT=28 EXIT=0
+BIT=29 EXIT=0
+BIT=30 EXIT=0
+BIT=31 EXIT=0
+--- BIT 0 ---
+[FAULT_INJECTION] BIT=0 ORIGINAL=002081b3 FAULTY=002081b2
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 1 ---
+[FAULT_INJECTION] BIT=1 ORIGINAL=002081b3 FAULTY=002081b1
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 2 ---
+[FAULT_INJECTION] BIT=2 ORIGINAL=002081b3 FAULTY=002081b7
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=080 FORMAT EXP=1 ACT=4 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 3 ---
+[FAULT_INJECTION] BIT=3 ORIGINAL=002081b3 FAULTY=002081bb
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=000 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 4 ---
+[FAULT_INJECTION] BIT=4 ORIGINAL=002081b3 FAULTY=002081a3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=008 FORMAT EXP=1 ACT=2 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 5 ---
+[FAULT_INJECTION] BIT=5 ORIGINAL=002081b3 FAULTY=00208193
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=002 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 6 ---
+[FAULT_INJECTION] BIT=6 ORIGINAL=002081b3 FAULTY=002081f3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=400 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 7 ---
+[FAULT_INJECTION] BIT=7 ORIGINAL=002081b3 FAULTY=00208133
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 8 ---
+[FAULT_INJECTION] BIT=8 ORIGINAL=002081b3 FAULTY=002080b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 9 ---
+[FAULT_INJECTION] BIT=9 ORIGINAL=002081b3 FAULTY=002083b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 10 ---
+[FAULT_INJECTION] BIT=10 ORIGINAL=002081b3 FAULTY=002085b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 11 ---
+[FAULT_INJECTION] BIT=11 ORIGINAL=002081b3 FAULTY=002089b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 12 ---
+[FAULT_INJECTION] BIT=12 ORIGINAL=002081b3 FAULTY=002091b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=0
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 13 ---
+[FAULT_INJECTION] BIT=13 ORIGINAL=002081b3 FAULTY=0020a1b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=0
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 14 ---
+[FAULT_INJECTION] BIT=14 ORIGINAL=002081b3 FAULTY=0020c1b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=0
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 15 ---
+[FAULT_INJECTION] BIT=15 ORIGINAL=002081b3 FAULTY=002001b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 16 ---
+[FAULT_INJECTION] BIT=16 ORIGINAL=002081b3 FAULTY=002181b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 17 ---
+[FAULT_INJECTION] BIT=17 ORIGINAL=002081b3 FAULTY=002281b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 18 ---
+[FAULT_INJECTION] BIT=18 ORIGINAL=002081b3 FAULTY=002481b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 19 ---
+[FAULT_INJECTION] BIT=19 ORIGINAL=002081b3 FAULTY=002881b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 20 ---
+[FAULT_INJECTION] BIT=20 ORIGINAL=002081b3 FAULTY=003081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 21 ---
+[FAULT_INJECTION] BIT=21 ORIGINAL=002081b3 FAULTY=000081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 22 ---
+[FAULT_INJECTION] BIT=22 ORIGINAL=002081b3 FAULTY=006081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 23 ---
+[FAULT_INJECTION] BIT=23 ORIGINAL=002081b3 FAULTY=00a081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 24 ---
+[FAULT_INJECTION] BIT=24 ORIGINAL=002081b3 FAULTY=012081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=0 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 25 ---
+[FAULT_INJECTION] BIT=25 ORIGINAL=002081b3 FAULTY=022081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 26 ---
+[FAULT_INJECTION] BIT=26 ORIGINAL=002081b3 FAULTY=042081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 27 ---
+[FAULT_INJECTION] BIT=27 ORIGINAL=002081b3 FAULTY=082081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 28 ---
+[FAULT_INJECTION] BIT=28 ORIGINAL=002081b3 FAULTY=102081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 29 ---
+[FAULT_INJECTION] BIT=29 ORIGINAL=002081b3 FAULTY=202081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 30 ---
+[FAULT_INJECTION] BIT=30 ORIGINAL=002081b3 FAULTY=402081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=0 REG_OK=1 ALU_OK=0
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+--- BIT 31 ---
+[FAULT_INJECTION] BIT=31 ORIGINAL=002081b3 FAULTY=802081b3
+UVM_ERROR verification/env/dec_scoreboard.sv(64) @ 15000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] FAIL | INSTR=002081b3 CLASS EXP=001 ACT=001 FORMAT EXP=1 ACT=1 ILLEGAL EXP=0 ACT=1 REG_OK=1 ALU_OK=1
+[FAULT_INJECTION] Instruction restored
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=41 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0

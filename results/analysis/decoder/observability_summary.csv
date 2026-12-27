@@ -1,0 +1,4 @@
+level,injected,detected,no_observable_change,invalid,detection_rate
+baseline,32,13,19,0,40.62
+registers,32,28,4,0,87.50
+full,32,32,0,0,100.00

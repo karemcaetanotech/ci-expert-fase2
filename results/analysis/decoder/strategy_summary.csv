@@ -1,0 +1,4 @@
+strategy,mean_coverage,coverage_stdev,mean_cpu_seconds
+uniform,62.49666666666667,1.9511620469180233,0.41
+balanced,66.67,0.3637306695894616,0.4633333333333333
+hybrid,100.0,0.0,0.49

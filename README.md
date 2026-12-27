@@ -116,27 +116,34 @@ Use a new experiment directory when repeating runs.
 
 ## Limitations and Future Work
 
-The reported coverage applies only to the implemented
-coverage model and isolated ALU.
+Functional coverage is restricted to the defined verification requirements
+and coverage models of each functional unit.
 
-The fault campaign evaluates a specific combinational
-signal and transaction. It does not establish
-processor-wide fault tolerance or physical SEU behavior.
+The ALU environment uses an extracted combinational wrapper.
+The immediate generator and decoder environments exercise logic within
+the original RVX RTL through hierarchical stimulation.
 
-Future work includes integration with the complete
-RVX processor and comparative evaluation of the
-Golden, GTMR and DTMR architectures.
+These experiments do not replace processor-level architectural
+verification.
+
+The fault campaigns evaluate specific single-bit fault models
+and do not establish processor-wide fault tolerance or physical SEU behavior.
+
+Future work includes branch decision logic and integrated verification.
+
+Comparative evaluation of Golden, GTMR and DTMR remains a future research
+direction, subject to the availability of the corresponding RTL versions.
 
 ## Project Status
 
-- ALU verification environment: completed
-- Functional and structural coverage: evaluated
-- Fault injection campaign: completed
-- Experimental reproducibility: validated
+- ALU verification: completed within the isolated scope
+- Immediate generator verification: completed within the defined scope
+- Instruction decoder verification: completed within the defined scope
+- Functional coverage and fault injection: evaluated
+- Branch decision logic: planned
+- Integrated processor verification: planned
 - Scientific paper: in preparation
 - Scientific poster: in preparation
-
-
 
 ## Immediate Generator Verification
 
@@ -177,3 +184,31 @@ Functional coverage refers to the defined coverage bins.
 Hierarchical stimulus injection isolates the target functional
 unit and does not constitute integrated processor verification.
 Fault detection results apply only to the evaluated fault model.
+
+## Instruction Decoder Verification
+
+The instruction decoder was verified using a UVM environment connected
+to the original RVX RTL.
+
+The experimental evaluation includes directed tests, randomized stimulus,
+multiple seeds and fault observability analysis.
+
+### Verification Strategy Comparison
+
+![Decoder verification strategy](results/analysis/decoder/strategy_comparison.png)
+
+### Fault Observability
+
+![Decoder fault observability](results/analysis/decoder/fault_observability.png)
+
+| Observation Level | Detected Faults | Detection Rate |
+|---|---:|---:|
+| Baseline | 13/32 | 40.62% |
+| Register checks | 28/32 | 87.50% |
+| Register and ALU control checks | 32/32 | 100.00% |
+
+These results apply to the selected ADD instruction and the defined
+single-bit instruction fault model.
+
+See the [decoder experimental results](docs/decoder_experimental_results.md)
+and [verification plan](docs/verification_plan_decoder.md) for details.

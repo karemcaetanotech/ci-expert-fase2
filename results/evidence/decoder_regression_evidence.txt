@@ -1,0 +1,72 @@
+========================================
+results/decoder_uvm/extended_regression_equal_budget/balanced_seed_123.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=1000 +ntb_random_seed=123 +CHECK_REGISTERS +CHECK_ALU_CONTROL +RANDOM_ONLY +BALANCED_RANDOM -l results/decoder_uvm/extended_regression/balanced_seed_123.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 66.25%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.420 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/balanced_seed_42.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=1000 +ntb_random_seed=42 +CHECK_REGISTERS +CHECK_ALU_CONTROL +RANDOM_ONLY +BALANCED_RANDOM -l results/decoder_uvm/extended_regression/balanced_seed_42.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 66.88%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.380 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/balanced_seed_7.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=1000 +ntb_random_seed=7 +CHECK_REGISTERS +CHECK_ALU_CONTROL +RANDOM_ONLY +BALANCED_RANDOM -l results/decoder_uvm/extended_regression/balanced_seed_7.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 66.88%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.590 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/hybrid_seed_123.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=958 +BALANCED_RANDOM +ntb_random_seed=123 +CHECK_REGISTERS +CHECK_ALU_CONTROL -l results/decoder_uvm/extended_regression_equal_budget/hybrid_seed_123.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.530 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/hybrid_seed_42.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=958 +BALANCED_RANDOM +ntb_random_seed=42 +CHECK_REGISTERS +CHECK_ALU_CONTROL -l results/decoder_uvm/extended_regression_equal_budget/hybrid_seed_42.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.460 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/hybrid_seed_7.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=958 +BALANCED_RANDOM +ntb_random_seed=7 +CHECK_REGISTERS +CHECK_ALU_CONTROL -l results/decoder_uvm/extended_regression_equal_budget/hybrid_seed_7.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.480 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/uniform_seed_123.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=1000 +ntb_random_seed=123 +CHECK_REGISTERS +CHECK_ALU_CONTROL +RANDOM_ONLY -l results/decoder_uvm/extended_regression/uniform_seed_123.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 64.06%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.330 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/uniform_seed_42.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=1000 +ntb_random_seed=42 +CHECK_REGISTERS +CHECK_ALU_CONTROL +RANDOM_ONLY -l results/decoder_uvm/extended_regression/uniform_seed_42.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 60.31%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.490 seconds;       Data structure size:   0.6Mb
+========================================
+results/decoder_uvm/extended_regression_equal_budget/uniform_seed_7.log
+Command: /home/karem.caetano/ci-expert-fase2/results/decoder_uvm/extended_build/simv +UVM_TESTNAME=dec_test +NUM_VECTORS=1000 +ntb_random_seed=7 +CHECK_REGISTERS +CHECK_ALU_CONTROL +RANDOM_ONLY -l results/decoder_uvm/extended_regression/uniform_seed_7.log
+UVM_INFO verification/env/dec_coverage.sv(123) @ 20000000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 63.12%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 20000000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.410 seconds;       Data structure size:   0.6Mb
