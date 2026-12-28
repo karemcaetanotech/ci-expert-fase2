@@ -1,0 +1,74 @@
+========================================
+results/branch_rtl/simulation.log
+TOTAL=31 | PASSED=31 | FAILED=0
+CPU Time:      0.230 seconds;       Data structure size:   0.0Mb
+========================================
+results/branch_uvm/directed.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 1340000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.400 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/balanced_1000_seed_123/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.400 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/balanced_1000_seed_42/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.400 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/balanced_1000_seed_7/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.410 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/hybrid_1000_seed_123/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.420 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/hybrid_1000_seed_42/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.390 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/hybrid_1000_seed_7/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.410 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/uniform_1000_seed_123/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 53.12%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.330 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/uniform_1000_seed_42/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 67.19%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.370 seconds;       Data structure size:   0.7Mb
+========================================
+results/branch_uvm/uniform_1000_seed_7/simulation.log
+UVM_INFO verification/env/br_coverage.sv(113) @ 20000000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 37.85%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 20000000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=1000 | PASSED=1000 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+CPU Time:      0.330 seconds;       Data structure size:   0.7Mb

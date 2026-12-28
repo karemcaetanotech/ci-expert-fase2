@@ -140,7 +140,7 @@ direction, subject to the availability of the corresponding RTL versions.
 - Immediate generator verification: completed within the defined scope
 - Instruction decoder verification: completed within the defined scope
 - Functional coverage and fault injection: evaluated
-- Branch decision logic: planned
+- Branch decision logic: completed within the defined scope
 - Integrated processor verification: planned
 - Scientific paper: in preparation
 - Scientific poster: in preparation
@@ -212,3 +212,22 @@ single-bit instruction fault model.
 
 See the [decoder experimental results](docs/decoder_experimental_results.md)
 and [verification plan](docs/verification_plan_decoder.md) for details.
+
+## Branch Decision Logic Verification
+
+The UVM environment validates conditional branches, unconditional
+jumps, signed and unsigned comparisons, and illegal branch encodings.
+
+### Stimulus Strategy Comparison
+
+![Branch strategy comparison](results/analysis/branch/strategy_comparison.png)
+
+### Fault Sensitivity
+
+![Branch fault sensitivity](results/analysis/branch/fault_sensitivity.png)
+
+The campaign detected 66 of 192 injected single-bit operand faults.
+Detection depends on the instruction and selected operand values.
+
+See the [experimental results](docs/branch_experimental_results.md)
+for methodology, evidence and limitations.

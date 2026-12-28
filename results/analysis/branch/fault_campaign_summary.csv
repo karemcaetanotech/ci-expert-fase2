@@ -1,0 +1,7 @@
+instruction,injected,detected,no_observable_change,invalid,prediction_disagreements,detection_rate
+BEQ,32,32,0,0,0,100.0
+BNE,32,32,0,0,0,100.0
+BLT,32,1,31,0,0,3.125
+BGE,32,1,31,0,0,3.125
+BLTU,32,0,32,0,0,0.0
+BGEU,32,0,32,0,0,0.0

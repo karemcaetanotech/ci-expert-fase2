@@ -1,0 +1,592 @@
+========================================
+dashboard.txt
+Dashboard
+
+Date: Mon Dec 28 02:33:31 2026
+
+User: karem.caetano
+
+Version: W-2024.09-SP2-3
+Command line: urg -dir results/branch_uvm/coverage.vdb -report results/branch_uvm/coverage_report -format text
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH GROUP
+ 40.65  14.36  35.72  32.08  21.08 100.00
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances
+SCORE  LINE   COND   TOGGLE BRANCH NAME
+ 32.35  24.50  39.13  32.16  33.60 br_tb_top
+  3.62   5.78   4.04   0.00   4.66 uvm_custom_install_verdi_recording
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH
+ 25.81  14.36  35.72  32.08  21.08
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary
+SCORE  INST SCORE WEIGHT
+100.00 100.00     1
+
+========================================
+modlist.txt
+Design Module List
+
+Total Module Definition Coverage Summary
+SCORE  LINE   COND   TOGGLE BRANCH
+ 25.81  14.36  35.72  32.08  21.08
+
+
+Total modules in report: 4
+-------------------------------------------------------------------------------
+SCORE  LINE   COND   TOGGLE BRANCH NAME
+  3.62   5.78   4.04   0.00   4.66 uvm_custom_install_verdi_recording
+ 30.74  22.97  39.13  27.29  33.60 rvx_core
+ 86.27 --     --      86.27 --     br_if
+ 93.04 100.00 --      86.08 --     br_tb_top
+
+========================================
+grpinfo.txt
+Group : br_pkg::br_coverage::br_cg
+
+===============================================================================
+Group : br_pkg::br_coverage::br_cg
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING
+100.00 100.00    1      100    1        1            64           64
+
+
+Source File(s) :
+
+/home/karem.caetano/ci-expert-fase2/verification/env/br_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME
+100.00 1      100    1        64           64            br_tb_top.me.obj.br_cg
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   br_pkg::br_coverage::br_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT
+Variables 27       0         27      100.00
+Crosses   54       0         54      100.00
+
+
+Variables for Group  br_pkg::br_coverage::br_cg
+
+
+VARIABLE         EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT
+cp_category      12       0         12      100.00  100  1      1        0
+cp_branch_op     6        0         6       100.00  100  1      1        0
+cp_taken         2        0         2       100.00  100  1      1        0
+cp_sign_pair     4        0         4       100.00  100  1      1        0
+cp_operand_order 3        0         3       100.00  100  1      1        0
+
+
+Crosses for Group  br_pkg::br_coverage::br_cg
+
+
+CROSS          EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT
+cross_decision 12       0         12      100.00  100  1      1        0
+cross_sign     24       0         24      100.00  100  1      1        0
+cross_order    18       0         18      100.00  100  1      1        0
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_category
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 12       0         12      100.00
+
+
+User Defined Bins for cp_category
+
+
+Bins
+
+NAME               COUNT AT LEAST
+other              2     1
+illegal_jalr       1     1
+jalr               1     1
+jal                1     1
+illegal_branches_6 1     1
+illegal_branches_7 1     1
+branch_ops_0       10    1
+branch_ops_1       10    1
+branch_ops_2       10    1
+branch_ops_3       10    1
+branch_ops_4       10    1
+branch_ops_5       10    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_branch_op
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 6        0         6       100.00
+
+
+User Defined Bins for cp_branch_op
+
+
+Bins
+
+NAME         COUNT AT LEAST
+operations_0 10    1
+operations_1 10    1
+operations_2 10    1
+operations_3 10    1
+operations_4 10    1
+operations_5 10    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_taken
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 2        0         2       100.00
+
+
+User Defined Bins for cp_taken
+
+
+Bins
+
+NAME         COUNT AT LEAST
+branch_taken 30    1
+not_taken    30    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_sign_pair
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 4        0         4       100.00
+
+
+User Defined Bins for cp_sign_pair
+
+
+Bins
+
+NAME           COUNT AT LEAST
+combinations_0 18    1
+combinations_1 12    1
+combinations_2 12    1
+combinations_3 18    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_operand_order
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 3        0         3       100.00
+
+
+User Defined Bins for cp_operand_order
+
+
+Bins
+
+NAME    COUNT AT LEAST
+greater 24    1
+less    24    1
+equal   12    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cross_decision
+
+
+Samples crossed: cp_branch_op cp_taken
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+Automatically Generated Cross Bins 12       0         12      100.00
+
+
+Automatically Generated Cross Bins for cross_decision
+
+
+Bins
+
+cp_branch_op cp_taken     COUNT AT LEAST
+operations_0 not_taken    8     1
+operations_0 branch_taken 2     1
+operations_1 branch_taken 8     1
+operations_1 not_taken    2     1
+operations_2 branch_taken 4     1
+operations_2 not_taken    6     1
+operations_3 not_taken    4     1
+operations_3 branch_taken 6     1
+operations_4 branch_taken 4     1
+operations_4 not_taken    6     1
+operations_5 not_taken    4     1
+operations_5 branch_taken 6     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cross_sign
+
+
+Samples crossed: cp_branch_op cp_sign_pair
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+Automatically Generated Cross Bins 24       0         24      100.00
+
+
+Automatically Generated Cross Bins for cross_sign
+
+
+Bins
+
+cp_branch_op cp_sign_pair   COUNT AT LEAST
+operations_0 combinations_3 3     1
+operations_0 combinations_2 2     1
+operations_0 combinations_1 2     1
+operations_0 combinations_0 3     1
+operations_1 combinations_3 3     1
+operations_1 combinations_2 2     1
+operations_1 combinations_1 2     1
+operations_1 combinations_0 3     1
+operations_2 combinations_3 3     1
+operations_2 combinations_2 2     1
+operations_2 combinations_1 2     1
+operations_2 combinations_0 3     1
+operations_3 combinations_3 3     1
+operations_3 combinations_2 2     1
+operations_3 combinations_1 2     1
+operations_3 combinations_0 3     1
+operations_4 combinations_3 3     1
+operations_4 combinations_2 2     1
+operations_4 combinations_1 2     1
+operations_4 combinations_0 3     1
+operations_5 combinations_3 3     1
+operations_5 combinations_2 2     1
+operations_5 combinations_1 2     1
+operations_5 combinations_0 3     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cross_order
+
+
+Samples crossed: cp_branch_op cp_operand_order
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+Automatically Generated Cross Bins 18       0         18      100.00
+
+
+Automatically Generated Cross Bins for cross_order
+
+
+Bins
+
+cp_branch_op cp_operand_order COUNT AT LEAST
+operations_0 greater          4     1
+operations_0 less             4     1
+operations_0 equal            2     1
+operations_1 greater          4     1
+operations_1 less             4     1
+operations_1 equal            2     1
+operations_2 greater          4     1
+operations_2 less             4     1
+operations_2 equal            2     1
+operations_3 greater          4     1
+operations_3 less             4     1
+operations_3 equal            2     1
+operations_4 greater          4     1
+operations_4 less             4     1
+operations_4 equal            2     1
+operations_5 greater          4     1
+operations_5 less             4     1
+operations_5 equal            2     1
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : br_tb_top.me.obj.br_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING
+100.00 1      100    1        64           64
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME
+100.00 100.00    1      100    1        1            64           64                    br_pkg::br_coverage::br_cg
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   br_tb_top.me.obj.br_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT
+Variables 27       0         27      100.00
+Crosses   54       0         54      100.00
+
+
+Variables for Group Instance  br_tb_top.me.obj.br_cg
+
+
+VARIABLE         EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT
+cp_category      12       0         12      100.00  100  1      1        0
+cp_branch_op     6        0         6       100.00  100  1      1        0
+cp_taken         2        0         2       100.00  100  1      1        0
+cp_sign_pair     4        0         4       100.00  100  1      1        0
+cp_operand_order 3        0         3       100.00  100  1      1        0
+
+
+Crosses for Group Instance  br_tb_top.me.obj.br_cg
+
+
+CROSS          EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT
+cross_decision 12       0         12      100.00  100  1      1        0
+cross_sign     24       0         24      100.00  100  1      1        0
+cross_order    18       0         18      100.00  100  1      1        0
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_category
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 12       0         12      100.00
+
+
+User Defined Bins for cp_category
+
+
+Bins
+
+NAME               COUNT AT LEAST
+other              2     1
+illegal_jalr       1     1
+jalr               1     1
+jal                1     1
+illegal_branches_6 1     1
+illegal_branches_7 1     1
+branch_ops_0       10    1
+branch_ops_1       10    1
+branch_ops_2       10    1
+branch_ops_3       10    1
+branch_ops_4       10    1
+branch_ops_5       10    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_branch_op
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 6        0         6       100.00
+
+
+User Defined Bins for cp_branch_op
+
+
+Bins
+
+NAME         COUNT AT LEAST
+operations_0 10    1
+operations_1 10    1
+operations_2 10    1
+operations_3 10    1
+operations_4 10    1
+operations_5 10    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_taken
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 2        0         2       100.00
+
+
+User Defined Bins for cp_taken
+
+
+Bins
+
+NAME         COUNT AT LEAST
+branch_taken 30    1
+not_taken    30    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_sign_pair
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 4        0         4       100.00
+
+
+User Defined Bins for cp_sign_pair
+
+
+Bins
+
+NAME           COUNT AT LEAST
+combinations_0 18    1
+combinations_1 12    1
+combinations_2 12    1
+combinations_3 18    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_operand_order
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT
+User Defined Bins 3        0         3       100.00
+
+
+User Defined Bins for cp_operand_order
+
+
+Bins
+
+NAME    COUNT AT LEAST
+greater 24    1
+less    24    1
+equal   12    1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cross_decision
+
+
+Samples crossed: cp_branch_op cp_taken
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+Automatically Generated Cross Bins 12       0         12      100.00
+
+
+Automatically Generated Cross Bins for cross_decision
+
+
+Bins
+
+cp_branch_op cp_taken     COUNT AT LEAST
+operations_0 not_taken    8     1
+operations_0 branch_taken 2     1
+operations_1 branch_taken 8     1
+operations_1 not_taken    2     1
+operations_2 branch_taken 4     1
+operations_2 not_taken    6     1
+operations_3 not_taken    4     1
+operations_3 branch_taken 6     1
+operations_4 branch_taken 4     1
+operations_4 not_taken    6     1
+operations_5 not_taken    4     1
+operations_5 branch_taken 6     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cross_sign
+
+
+Samples crossed: cp_branch_op cp_sign_pair
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+Automatically Generated Cross Bins 24       0         24      100.00
+
+
+Automatically Generated Cross Bins for cross_sign
+
+
+Bins
+
+cp_branch_op cp_sign_pair   COUNT AT LEAST
+operations_0 combinations_3 3     1
+operations_0 combinations_2 2     1
+operations_0 combinations_1 2     1
+operations_0 combinations_0 3     1
+operations_1 combinations_3 3     1
+operations_1 combinations_2 2     1
+operations_1 combinations_1 2     1
+operations_1 combinations_0 3     1
+operations_2 combinations_3 3     1
+operations_2 combinations_2 2     1
+operations_2 combinations_1 2     1
+operations_2 combinations_0 3     1
+operations_3 combinations_3 3     1
+operations_3 combinations_2 2     1
+operations_3 combinations_1 2     1
+operations_3 combinations_0 3     1
+operations_4 combinations_3 3     1
+operations_4 combinations_2 2     1
+operations_4 combinations_1 2     1
+operations_4 combinations_0 3     1
+operations_5 combinations_3 3     1
+operations_5 combinations_2 2     1
+operations_5 combinations_1 2     1
+operations_5 combinations_0 3     1
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cross_order
+
+
+Samples crossed: cp_branch_op cp_operand_order
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING
+Automatically Generated Cross Bins 18       0         18      100.00
+
+
+Automatically Generated Cross Bins for cross_order
+
+
+Bins
+
+cp_branch_op cp_operand_order COUNT AT LEAST
+operations_0 greater          4     1
+operations_0 less             4     1
+operations_0 equal            2     1
+operations_1 greater          4     1
+operations_1 less             4     1
+operations_1 equal            2     1
+operations_2 greater          4     1
+operations_2 less             4     1
+operations_2 equal            2     1
+operations_3 greater          4     1
+operations_3 less             4     1
+operations_3 equal            2     1
+operations_4 greater          4     1
+operations_4 less             4     1
+operations_4 equal            2     1
+operations_5 greater          4     1
+operations_5 less             4     1
+operations_5 equal            2     1

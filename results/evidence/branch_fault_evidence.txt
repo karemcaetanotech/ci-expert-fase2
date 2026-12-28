@@ -1,0 +1,1410 @@
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_0.log
+[FAULT_INJECTION] TXN=0 BIT=0 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000001 OBSERVED=00000001 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_10.log
+[FAULT_INJECTION] TXN=0 BIT=10 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000400 OBSERVED=00000400 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_11.log
+[FAULT_INJECTION] TXN=0 BIT=11 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000800 OBSERVED=00000800 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_12.log
+[FAULT_INJECTION] TXN=0 BIT=12 INSTR=00208063 ORIGINAL=00000000 FAULTY=00001000 OBSERVED=00001000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_13.log
+[FAULT_INJECTION] TXN=0 BIT=13 INSTR=00208063 ORIGINAL=00000000 FAULTY=00002000 OBSERVED=00002000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_14.log
+[FAULT_INJECTION] TXN=0 BIT=14 INSTR=00208063 ORIGINAL=00000000 FAULTY=00004000 OBSERVED=00004000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_15.log
+[FAULT_INJECTION] TXN=0 BIT=15 INSTR=00208063 ORIGINAL=00000000 FAULTY=00008000 OBSERVED=00008000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_16.log
+[FAULT_INJECTION] TXN=0 BIT=16 INSTR=00208063 ORIGINAL=00000000 FAULTY=00010000 OBSERVED=00010000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_17.log
+[FAULT_INJECTION] TXN=0 BIT=17 INSTR=00208063 ORIGINAL=00000000 FAULTY=00020000 OBSERVED=00020000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_18.log
+[FAULT_INJECTION] TXN=0 BIT=18 INSTR=00208063 ORIGINAL=00000000 FAULTY=00040000 OBSERVED=00040000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_19.log
+[FAULT_INJECTION] TXN=0 BIT=19 INSTR=00208063 ORIGINAL=00000000 FAULTY=00080000 OBSERVED=00080000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_1.log
+[FAULT_INJECTION] TXN=0 BIT=1 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000002 OBSERVED=00000002 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_20.log
+[FAULT_INJECTION] TXN=0 BIT=20 INSTR=00208063 ORIGINAL=00000000 FAULTY=00100000 OBSERVED=00100000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_21.log
+[FAULT_INJECTION] TXN=0 BIT=21 INSTR=00208063 ORIGINAL=00000000 FAULTY=00200000 OBSERVED=00200000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_22.log
+[FAULT_INJECTION] TXN=0 BIT=22 INSTR=00208063 ORIGINAL=00000000 FAULTY=00400000 OBSERVED=00400000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_23.log
+[FAULT_INJECTION] TXN=0 BIT=23 INSTR=00208063 ORIGINAL=00000000 FAULTY=00800000 OBSERVED=00800000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_24.log
+[FAULT_INJECTION] TXN=0 BIT=24 INSTR=00208063 ORIGINAL=00000000 FAULTY=01000000 OBSERVED=01000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_25.log
+[FAULT_INJECTION] TXN=0 BIT=25 INSTR=00208063 ORIGINAL=00000000 FAULTY=02000000 OBSERVED=02000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_26.log
+[FAULT_INJECTION] TXN=0 BIT=26 INSTR=00208063 ORIGINAL=00000000 FAULTY=04000000 OBSERVED=04000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_27.log
+[FAULT_INJECTION] TXN=0 BIT=27 INSTR=00208063 ORIGINAL=00000000 FAULTY=08000000 OBSERVED=08000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_28.log
+[FAULT_INJECTION] TXN=0 BIT=28 INSTR=00208063 ORIGINAL=00000000 FAULTY=10000000 OBSERVED=10000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_29.log
+[FAULT_INJECTION] TXN=0 BIT=29 INSTR=00208063 ORIGINAL=00000000 FAULTY=20000000 OBSERVED=20000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_2.log
+[FAULT_INJECTION] TXN=0 BIT=2 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000004 OBSERVED=00000004 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_30.log
+[FAULT_INJECTION] TXN=0 BIT=30 INSTR=00208063 ORIGINAL=00000000 FAULTY=40000000 OBSERVED=40000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_31.log
+[FAULT_INJECTION] TXN=0 BIT=31 INSTR=00208063 ORIGINAL=00000000 FAULTY=80000000 OBSERVED=80000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_3.log
+[FAULT_INJECTION] TXN=0 BIT=3 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000008 OBSERVED=00000008 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_4.log
+[FAULT_INJECTION] TXN=0 BIT=4 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000010 OBSERVED=00000010 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_5.log
+[FAULT_INJECTION] TXN=0 BIT=5 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000020 OBSERVED=00000020 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_6.log
+[FAULT_INJECTION] TXN=0 BIT=6 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000040 OBSERVED=00000040 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_7.log
+[FAULT_INJECTION] TXN=0 BIT=7 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000080 OBSERVED=00000080 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_8.log
+[FAULT_INJECTION] TXN=0 BIT=8 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000100 OBSERVED=00000100 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BEQ/bit_9.log
+[FAULT_INJECTION] TXN=0 BIT=9 INSTR=00208063 ORIGINAL=00000000 FAULTY=00000200 OBSERVED=00000200 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 15000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00208063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_0.log
+[FAULT_INJECTION] TXN=30 BIT=0 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000001 OBSERVED=00000001 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_10.log
+[FAULT_INJECTION] TXN=30 BIT=10 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000400 OBSERVED=00000400 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_11.log
+[FAULT_INJECTION] TXN=30 BIT=11 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000800 OBSERVED=00000800 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_12.log
+[FAULT_INJECTION] TXN=30 BIT=12 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00001000 OBSERVED=00001000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_13.log
+[FAULT_INJECTION] TXN=30 BIT=13 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00002000 OBSERVED=00002000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_14.log
+[FAULT_INJECTION] TXN=30 BIT=14 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00004000 OBSERVED=00004000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_15.log
+[FAULT_INJECTION] TXN=30 BIT=15 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00008000 OBSERVED=00008000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_16.log
+[FAULT_INJECTION] TXN=30 BIT=16 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00010000 OBSERVED=00010000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_17.log
+[FAULT_INJECTION] TXN=30 BIT=17 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00020000 OBSERVED=00020000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_18.log
+[FAULT_INJECTION] TXN=30 BIT=18 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00040000 OBSERVED=00040000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_19.log
+[FAULT_INJECTION] TXN=30 BIT=19 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00080000 OBSERVED=00080000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_1.log
+[FAULT_INJECTION] TXN=30 BIT=1 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000002 OBSERVED=00000002 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_20.log
+[FAULT_INJECTION] TXN=30 BIT=20 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00100000 OBSERVED=00100000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_21.log
+[FAULT_INJECTION] TXN=30 BIT=21 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00200000 OBSERVED=00200000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_22.log
+[FAULT_INJECTION] TXN=30 BIT=22 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00400000 OBSERVED=00400000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_23.log
+[FAULT_INJECTION] TXN=30 BIT=23 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00800000 OBSERVED=00800000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_24.log
+[FAULT_INJECTION] TXN=30 BIT=24 INSTR=0020d063 ORIGINAL=00000000 FAULTY=01000000 OBSERVED=01000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_25.log
+[FAULT_INJECTION] TXN=30 BIT=25 INSTR=0020d063 ORIGINAL=00000000 FAULTY=02000000 OBSERVED=02000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_26.log
+[FAULT_INJECTION] TXN=30 BIT=26 INSTR=0020d063 ORIGINAL=00000000 FAULTY=04000000 OBSERVED=04000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_27.log
+[FAULT_INJECTION] TXN=30 BIT=27 INSTR=0020d063 ORIGINAL=00000000 FAULTY=08000000 OBSERVED=08000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_28.log
+[FAULT_INJECTION] TXN=30 BIT=28 INSTR=0020d063 ORIGINAL=00000000 FAULTY=10000000 OBSERVED=10000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_29.log
+[FAULT_INJECTION] TXN=30 BIT=29 INSTR=0020d063 ORIGINAL=00000000 FAULTY=20000000 OBSERVED=20000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_2.log
+[FAULT_INJECTION] TXN=30 BIT=2 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000004 OBSERVED=00000004 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_30.log
+[FAULT_INJECTION] TXN=30 BIT=30 INSTR=0020d063 ORIGINAL=00000000 FAULTY=40000000 OBSERVED=40000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_31.log
+[FAULT_INJECTION] TXN=30 BIT=31 INSTR=0020d063 ORIGINAL=00000000 FAULTY=80000000 OBSERVED=80000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 615000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=0020d063 A=00000000 B=00000000 TAKE EXP=1 ACT=0 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_3.log
+[FAULT_INJECTION] TXN=30 BIT=3 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000008 OBSERVED=00000008 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_4.log
+[FAULT_INJECTION] TXN=30 BIT=4 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000010 OBSERVED=00000010 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_5.log
+[FAULT_INJECTION] TXN=30 BIT=5 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000020 OBSERVED=00000020 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_6.log
+[FAULT_INJECTION] TXN=30 BIT=6 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000040 OBSERVED=00000040 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_7.log
+[FAULT_INJECTION] TXN=30 BIT=7 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000080 OBSERVED=00000080 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_8.log
+[FAULT_INJECTION] TXN=30 BIT=8 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000100 OBSERVED=00000100 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGE/bit_9.log
+[FAULT_INJECTION] TXN=30 BIT=9 INSTR=0020d063 ORIGINAL=00000000 FAULTY=00000200 OBSERVED=00000200 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_0.log
+[FAULT_INJECTION] TXN=50 BIT=0 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000001 OBSERVED=00000001 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_10.log
+[FAULT_INJECTION] TXN=50 BIT=10 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000400 OBSERVED=00000400 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_11.log
+[FAULT_INJECTION] TXN=50 BIT=11 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000800 OBSERVED=00000800 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_12.log
+[FAULT_INJECTION] TXN=50 BIT=12 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00001000 OBSERVED=00001000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_13.log
+[FAULT_INJECTION] TXN=50 BIT=13 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00002000 OBSERVED=00002000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_14.log
+[FAULT_INJECTION] TXN=50 BIT=14 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00004000 OBSERVED=00004000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_15.log
+[FAULT_INJECTION] TXN=50 BIT=15 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00008000 OBSERVED=00008000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_16.log
+[FAULT_INJECTION] TXN=50 BIT=16 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00010000 OBSERVED=00010000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_17.log
+[FAULT_INJECTION] TXN=50 BIT=17 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00020000 OBSERVED=00020000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_18.log
+[FAULT_INJECTION] TXN=50 BIT=18 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00040000 OBSERVED=00040000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_19.log
+[FAULT_INJECTION] TXN=50 BIT=19 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00080000 OBSERVED=00080000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_1.log
+[FAULT_INJECTION] TXN=50 BIT=1 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000002 OBSERVED=00000002 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_20.log
+[FAULT_INJECTION] TXN=50 BIT=20 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00100000 OBSERVED=00100000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_21.log
+[FAULT_INJECTION] TXN=50 BIT=21 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00200000 OBSERVED=00200000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_22.log
+[FAULT_INJECTION] TXN=50 BIT=22 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00400000 OBSERVED=00400000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_23.log
+[FAULT_INJECTION] TXN=50 BIT=23 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00800000 OBSERVED=00800000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_24.log
+[FAULT_INJECTION] TXN=50 BIT=24 INSTR=0020f063 ORIGINAL=00000000 FAULTY=01000000 OBSERVED=01000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_25.log
+[FAULT_INJECTION] TXN=50 BIT=25 INSTR=0020f063 ORIGINAL=00000000 FAULTY=02000000 OBSERVED=02000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_26.log
+[FAULT_INJECTION] TXN=50 BIT=26 INSTR=0020f063 ORIGINAL=00000000 FAULTY=04000000 OBSERVED=04000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_27.log
+[FAULT_INJECTION] TXN=50 BIT=27 INSTR=0020f063 ORIGINAL=00000000 FAULTY=08000000 OBSERVED=08000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_28.log
+[FAULT_INJECTION] TXN=50 BIT=28 INSTR=0020f063 ORIGINAL=00000000 FAULTY=10000000 OBSERVED=10000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_29.log
+[FAULT_INJECTION] TXN=50 BIT=29 INSTR=0020f063 ORIGINAL=00000000 FAULTY=20000000 OBSERVED=20000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_2.log
+[FAULT_INJECTION] TXN=50 BIT=2 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000004 OBSERVED=00000004 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_30.log
+[FAULT_INJECTION] TXN=50 BIT=30 INSTR=0020f063 ORIGINAL=00000000 FAULTY=40000000 OBSERVED=40000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_31.log
+[FAULT_INJECTION] TXN=50 BIT=31 INSTR=0020f063 ORIGINAL=00000000 FAULTY=80000000 OBSERVED=80000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_3.log
+[FAULT_INJECTION] TXN=50 BIT=3 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000008 OBSERVED=00000008 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_4.log
+[FAULT_INJECTION] TXN=50 BIT=4 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000010 OBSERVED=00000010 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_5.log
+[FAULT_INJECTION] TXN=50 BIT=5 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000020 OBSERVED=00000020 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_6.log
+[FAULT_INJECTION] TXN=50 BIT=6 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000040 OBSERVED=00000040 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_7.log
+[FAULT_INJECTION] TXN=50 BIT=7 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000080 OBSERVED=00000080 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_8.log
+[FAULT_INJECTION] TXN=50 BIT=8 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000100 OBSERVED=00000100 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BGEU/bit_9.log
+[FAULT_INJECTION] TXN=50 BIT=9 INSTR=0020f063 ORIGINAL=00000000 FAULTY=00000200 OBSERVED=00000200 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_0.log
+[FAULT_INJECTION] TXN=20 BIT=0 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000001 OBSERVED=00000001 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_10.log
+[FAULT_INJECTION] TXN=20 BIT=10 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000400 OBSERVED=00000400 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_11.log
+[FAULT_INJECTION] TXN=20 BIT=11 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000800 OBSERVED=00000800 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_12.log
+[FAULT_INJECTION] TXN=20 BIT=12 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00001000 OBSERVED=00001000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_13.log
+[FAULT_INJECTION] TXN=20 BIT=13 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00002000 OBSERVED=00002000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_14.log
+[FAULT_INJECTION] TXN=20 BIT=14 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00004000 OBSERVED=00004000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_15.log
+[FAULT_INJECTION] TXN=20 BIT=15 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00008000 OBSERVED=00008000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_16.log
+[FAULT_INJECTION] TXN=20 BIT=16 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00010000 OBSERVED=00010000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_17.log
+[FAULT_INJECTION] TXN=20 BIT=17 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00020000 OBSERVED=00020000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_18.log
+[FAULT_INJECTION] TXN=20 BIT=18 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00040000 OBSERVED=00040000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_19.log
+[FAULT_INJECTION] TXN=20 BIT=19 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00080000 OBSERVED=00080000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_1.log
+[FAULT_INJECTION] TXN=20 BIT=1 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000002 OBSERVED=00000002 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_20.log
+[FAULT_INJECTION] TXN=20 BIT=20 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00100000 OBSERVED=00100000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_21.log
+[FAULT_INJECTION] TXN=20 BIT=21 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00200000 OBSERVED=00200000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_22.log
+[FAULT_INJECTION] TXN=20 BIT=22 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00400000 OBSERVED=00400000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_23.log
+[FAULT_INJECTION] TXN=20 BIT=23 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00800000 OBSERVED=00800000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_24.log
+[FAULT_INJECTION] TXN=20 BIT=24 INSTR=0020c063 ORIGINAL=00000000 FAULTY=01000000 OBSERVED=01000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_25.log
+[FAULT_INJECTION] TXN=20 BIT=25 INSTR=0020c063 ORIGINAL=00000000 FAULTY=02000000 OBSERVED=02000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_26.log
+[FAULT_INJECTION] TXN=20 BIT=26 INSTR=0020c063 ORIGINAL=00000000 FAULTY=04000000 OBSERVED=04000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_27.log
+[FAULT_INJECTION] TXN=20 BIT=27 INSTR=0020c063 ORIGINAL=00000000 FAULTY=08000000 OBSERVED=08000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_28.log
+[FAULT_INJECTION] TXN=20 BIT=28 INSTR=0020c063 ORIGINAL=00000000 FAULTY=10000000 OBSERVED=10000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_29.log
+[FAULT_INJECTION] TXN=20 BIT=29 INSTR=0020c063 ORIGINAL=00000000 FAULTY=20000000 OBSERVED=20000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_2.log
+[FAULT_INJECTION] TXN=20 BIT=2 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000004 OBSERVED=00000004 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_30.log
+[FAULT_INJECTION] TXN=20 BIT=30 INSTR=0020c063 ORIGINAL=00000000 FAULTY=40000000 OBSERVED=40000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_31.log
+[FAULT_INJECTION] TXN=20 BIT=31 INSTR=0020c063 ORIGINAL=00000000 FAULTY=80000000 OBSERVED=80000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 415000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=0020c063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_3.log
+[FAULT_INJECTION] TXN=20 BIT=3 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000008 OBSERVED=00000008 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_4.log
+[FAULT_INJECTION] TXN=20 BIT=4 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000010 OBSERVED=00000010 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_5.log
+[FAULT_INJECTION] TXN=20 BIT=5 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000020 OBSERVED=00000020 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_6.log
+[FAULT_INJECTION] TXN=20 BIT=6 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000040 OBSERVED=00000040 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_7.log
+[FAULT_INJECTION] TXN=20 BIT=7 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000080 OBSERVED=00000080 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_8.log
+[FAULT_INJECTION] TXN=20 BIT=8 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000100 OBSERVED=00000100 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLT/bit_9.log
+[FAULT_INJECTION] TXN=20 BIT=9 INSTR=0020c063 ORIGINAL=00000000 FAULTY=00000200 OBSERVED=00000200 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_0.log
+[FAULT_INJECTION] TXN=40 BIT=0 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000001 OBSERVED=00000001 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_10.log
+[FAULT_INJECTION] TXN=40 BIT=10 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000400 OBSERVED=00000400 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_11.log
+[FAULT_INJECTION] TXN=40 BIT=11 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000800 OBSERVED=00000800 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_12.log
+[FAULT_INJECTION] TXN=40 BIT=12 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00001000 OBSERVED=00001000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_13.log
+[FAULT_INJECTION] TXN=40 BIT=13 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00002000 OBSERVED=00002000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_14.log
+[FAULT_INJECTION] TXN=40 BIT=14 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00004000 OBSERVED=00004000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_15.log
+[FAULT_INJECTION] TXN=40 BIT=15 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00008000 OBSERVED=00008000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_16.log
+[FAULT_INJECTION] TXN=40 BIT=16 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00010000 OBSERVED=00010000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_17.log
+[FAULT_INJECTION] TXN=40 BIT=17 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00020000 OBSERVED=00020000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_18.log
+[FAULT_INJECTION] TXN=40 BIT=18 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00040000 OBSERVED=00040000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_19.log
+[FAULT_INJECTION] TXN=40 BIT=19 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00080000 OBSERVED=00080000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_1.log
+[FAULT_INJECTION] TXN=40 BIT=1 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000002 OBSERVED=00000002 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_20.log
+[FAULT_INJECTION] TXN=40 BIT=20 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00100000 OBSERVED=00100000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_21.log
+[FAULT_INJECTION] TXN=40 BIT=21 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00200000 OBSERVED=00200000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_22.log
+[FAULT_INJECTION] TXN=40 BIT=22 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00400000 OBSERVED=00400000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_23.log
+[FAULT_INJECTION] TXN=40 BIT=23 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00800000 OBSERVED=00800000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_24.log
+[FAULT_INJECTION] TXN=40 BIT=24 INSTR=0020e063 ORIGINAL=00000000 FAULTY=01000000 OBSERVED=01000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_25.log
+[FAULT_INJECTION] TXN=40 BIT=25 INSTR=0020e063 ORIGINAL=00000000 FAULTY=02000000 OBSERVED=02000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_26.log
+[FAULT_INJECTION] TXN=40 BIT=26 INSTR=0020e063 ORIGINAL=00000000 FAULTY=04000000 OBSERVED=04000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_27.log
+[FAULT_INJECTION] TXN=40 BIT=27 INSTR=0020e063 ORIGINAL=00000000 FAULTY=08000000 OBSERVED=08000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_28.log
+[FAULT_INJECTION] TXN=40 BIT=28 INSTR=0020e063 ORIGINAL=00000000 FAULTY=10000000 OBSERVED=10000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_29.log
+[FAULT_INJECTION] TXN=40 BIT=29 INSTR=0020e063 ORIGINAL=00000000 FAULTY=20000000 OBSERVED=20000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_2.log
+[FAULT_INJECTION] TXN=40 BIT=2 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000004 OBSERVED=00000004 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_30.log
+[FAULT_INJECTION] TXN=40 BIT=30 INSTR=0020e063 ORIGINAL=00000000 FAULTY=40000000 OBSERVED=40000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_31.log
+[FAULT_INJECTION] TXN=40 BIT=31 INSTR=0020e063 ORIGINAL=00000000 FAULTY=80000000 OBSERVED=80000000 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_3.log
+[FAULT_INJECTION] TXN=40 BIT=3 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000008 OBSERVED=00000008 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_4.log
+[FAULT_INJECTION] TXN=40 BIT=4 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000010 OBSERVED=00000010 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_5.log
+[FAULT_INJECTION] TXN=40 BIT=5 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000020 OBSERVED=00000020 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_6.log
+[FAULT_INJECTION] TXN=40 BIT=6 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000040 OBSERVED=00000040 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_7.log
+[FAULT_INJECTION] TXN=40 BIT=7 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000080 OBSERVED=00000080 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_8.log
+[FAULT_INJECTION] TXN=40 BIT=8 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000100 OBSERVED=00000100 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BLTU/bit_9.log
+[FAULT_INJECTION] TXN=40 BIT=9 INSTR=0020e063 ORIGINAL=00000000 FAULTY=00000200 OBSERVED=00000200 RS2=00000000
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_0.log
+[FAULT_INJECTION] TXN=10 BIT=0 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000001 OBSERVED=00000001 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_10.log
+[FAULT_INJECTION] TXN=10 BIT=10 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000400 OBSERVED=00000400 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_11.log
+[FAULT_INJECTION] TXN=10 BIT=11 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000800 OBSERVED=00000800 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_12.log
+[FAULT_INJECTION] TXN=10 BIT=12 INSTR=00209063 ORIGINAL=00000000 FAULTY=00001000 OBSERVED=00001000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_13.log
+[FAULT_INJECTION] TXN=10 BIT=13 INSTR=00209063 ORIGINAL=00000000 FAULTY=00002000 OBSERVED=00002000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_14.log
+[FAULT_INJECTION] TXN=10 BIT=14 INSTR=00209063 ORIGINAL=00000000 FAULTY=00004000 OBSERVED=00004000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_15.log
+[FAULT_INJECTION] TXN=10 BIT=15 INSTR=00209063 ORIGINAL=00000000 FAULTY=00008000 OBSERVED=00008000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_16.log
+[FAULT_INJECTION] TXN=10 BIT=16 INSTR=00209063 ORIGINAL=00000000 FAULTY=00010000 OBSERVED=00010000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_17.log
+[FAULT_INJECTION] TXN=10 BIT=17 INSTR=00209063 ORIGINAL=00000000 FAULTY=00020000 OBSERVED=00020000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_18.log
+[FAULT_INJECTION] TXN=10 BIT=18 INSTR=00209063 ORIGINAL=00000000 FAULTY=00040000 OBSERVED=00040000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_19.log
+[FAULT_INJECTION] TXN=10 BIT=19 INSTR=00209063 ORIGINAL=00000000 FAULTY=00080000 OBSERVED=00080000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_1.log
+[FAULT_INJECTION] TXN=10 BIT=1 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000002 OBSERVED=00000002 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_20.log
+[FAULT_INJECTION] TXN=10 BIT=20 INSTR=00209063 ORIGINAL=00000000 FAULTY=00100000 OBSERVED=00100000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_21.log
+[FAULT_INJECTION] TXN=10 BIT=21 INSTR=00209063 ORIGINAL=00000000 FAULTY=00200000 OBSERVED=00200000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_22.log
+[FAULT_INJECTION] TXN=10 BIT=22 INSTR=00209063 ORIGINAL=00000000 FAULTY=00400000 OBSERVED=00400000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_23.log
+[FAULT_INJECTION] TXN=10 BIT=23 INSTR=00209063 ORIGINAL=00000000 FAULTY=00800000 OBSERVED=00800000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_24.log
+[FAULT_INJECTION] TXN=10 BIT=24 INSTR=00209063 ORIGINAL=00000000 FAULTY=01000000 OBSERVED=01000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_25.log
+[FAULT_INJECTION] TXN=10 BIT=25 INSTR=00209063 ORIGINAL=00000000 FAULTY=02000000 OBSERVED=02000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_26.log
+[FAULT_INJECTION] TXN=10 BIT=26 INSTR=00209063 ORIGINAL=00000000 FAULTY=04000000 OBSERVED=04000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_27.log
+[FAULT_INJECTION] TXN=10 BIT=27 INSTR=00209063 ORIGINAL=00000000 FAULTY=08000000 OBSERVED=08000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_28.log
+[FAULT_INJECTION] TXN=10 BIT=28 INSTR=00209063 ORIGINAL=00000000 FAULTY=10000000 OBSERVED=10000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_29.log
+[FAULT_INJECTION] TXN=10 BIT=29 INSTR=00209063 ORIGINAL=00000000 FAULTY=20000000 OBSERVED=20000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_2.log
+[FAULT_INJECTION] TXN=10 BIT=2 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000004 OBSERVED=00000004 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_30.log
+[FAULT_INJECTION] TXN=10 BIT=30 INSTR=00209063 ORIGINAL=00000000 FAULTY=40000000 OBSERVED=40000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_31.log
+[FAULT_INJECTION] TXN=10 BIT=31 INSTR=00209063 ORIGINAL=00000000 FAULTY=80000000 OBSERVED=80000000 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_3.log
+[FAULT_INJECTION] TXN=10 BIT=3 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000008 OBSERVED=00000008 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_4.log
+[FAULT_INJECTION] TXN=10 BIT=4 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000010 OBSERVED=00000010 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_5.log
+[FAULT_INJECTION] TXN=10 BIT=5 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000020 OBSERVED=00000020 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_6.log
+[FAULT_INJECTION] TXN=10 BIT=6 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000040 OBSERVED=00000040 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_7.log
+[FAULT_INJECTION] TXN=10 BIT=7 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000080 OBSERVED=00000080 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_8.log
+[FAULT_INJECTION] TXN=10 BIT=8 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000100 OBSERVED=00000100 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
+========================================
+results/branch_uvm/fault_campaign_rs1_zero/BNE/bit_9.log
+[FAULT_INJECTION] TXN=10 BIT=9 INSTR=00209063 ORIGINAL=00000000 FAULTY=00000200 OBSERVED=00000200 RS2=00000000
+UVM_ERROR verification/env/br_scoreboard.sv(46) @ 215000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] FAIL | INSTR=00209063 A=00000000 B=00000000 TAKE EXP=0 ACT=1 BRANCH EXP=1 ACT=1 JUMP EXP=0 ACT=0 CONDITION_OK=0
+[FAULT_INJECTION] Operand restored: 00000000
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=66 | FAILED=1
+UVM_ERROR :    1
+UVM_FATAL :    0
