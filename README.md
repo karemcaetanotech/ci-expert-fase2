@@ -129,7 +129,7 @@ verification.
 The fault campaigns evaluate specific single-bit fault models
 and do not establish processor-wide fault tolerance or physical SEU behavior.
 
-Future work includes branch decision logic and integrated verification.
+Future work includes broader architectural verification and additional fault models.
 
 Comparative evaluation of Golden, GTMR and DTMR remains a future research
 direction, subject to the availability of the corresponding RTL versions.
@@ -141,7 +141,7 @@ direction, subject to the availability of the corresponding RTL versions.
 - Instruction decoder verification: completed within the defined scope
 - Functional coverage and fault injection: evaluated
 - Branch decision logic: completed within the defined scope
-- Integrated processor verification: planned
+- Integrated processor verification: directed program validated
 - Scientific paper: in preparation
 - Scientific poster: in preparation
 
@@ -231,3 +231,29 @@ Detection depends on the instruction and selected operand values.
 
 See the [experimental results](docs/branch_experimental_results.md)
 for methodology, evidence and limitations.
+
+## Integrated RVX Verification
+
+A directed program containing 23 encoded RISC-V instructions was
+executed through the original processor memory interface.
+
+The architectural signature was verified under four deterministic
+memory latency configurations.
+
+![Memory latency](results/analysis/integration/memory_latency.png)
+
+| Additional wait cycles | Observed cycles | Passed |
+|---|---:|---:|
+| 0 | 29 | 6/6 |
+| 1 | 54 | 6/6 |
+| 3 | 104 | 6/6 |
+| 7 | 204 | 6/6 |
+
+The final unit regression passed all 160 directed transactions
+across the four UVM environments.
+
+See the [integration results](docs/rvx_integration_results.md).
+
+The implemented experimental scope is technically validated.
+These results do not establish exhaustive RV32I compliance or
+processor-wide fault tolerance.

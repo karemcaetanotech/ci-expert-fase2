@@ -1,0 +1,7 @@
+RTL source: rtl/rvx_core.v
+RTL source commit:
+d950d821c988f5e4d8c0443b808c98019a166601
+RTL SHA-256:
+5f886e3cc091e9b81c2f341c92de06e1a56eb24a1751c9e37839084aca13ec45  rtl/rvx_core.v
+Simulator:
+Synopsys VCS W-2024.09-SP2-3

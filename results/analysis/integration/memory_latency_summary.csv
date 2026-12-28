@@ -1,0 +1,5 @@
+wait_cycles,observed_cycles,total,passed,failed
+0,29,6,6,0
+1,54,6,6,0
+3,104,6,6,0
+7,204,6,6,0

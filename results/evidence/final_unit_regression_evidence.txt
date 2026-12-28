@@ -1,0 +1,22 @@
+nohup: ignoring input
+===== COMPILING: alu =====
+UVM_INFO verification/env/alu_coverage.sv(91) @ 440000: uvm_test_top.env.coverage [ALU_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/alu_scoreboard.sv(114) @ 440000: uvm_test_top.env.scoreboard [ALU_SCOREBOARD] TOTAL=22 | PASSED=22 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+===== COMPILING: imm =====
+UVM_INFO verification/env/imm_coverage.sv(136) @ 580000: uvm_test_top.env.coverage [IMM_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/imm_scoreboard.sv(44) @ 580000: uvm_test_top.env.scoreboard [IMM_SCOREBOARD] TOTAL=29 | PASSED=29 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+===== COMPILING: dec =====
+UVM_INFO verification/env/dec_coverage.sv(123) @ 840000: uvm_test_top.env.coverage [DEC_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/dec_scoreboard.sv(84) @ 840000: uvm_test_top.env.scoreboard [DEC_SCOREBOARD] TOTAL=42 | PASSED=42 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+===== COMPILING: br =====
+UVM_INFO verification/env/br_coverage.sv(113) @ 1340000: uvm_test_top.env.coverage [BR_COVERAGE] Functional coverage: 100.00%
+UVM_INFO verification/env/br_scoreboard.sv(69) @ 1340000: uvm_test_top.env.scoreboard [BR_SCOREBOARD] TOTAL=67 | PASSED=67 | FAILED=0
+UVM_ERROR :    0
+UVM_FATAL :    0
+FINAL UNIT REGRESSION PASSED
